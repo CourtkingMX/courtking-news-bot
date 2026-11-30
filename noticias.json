@@ -1,13 +1,55 @@
 {
-  "updated": "30/11/2026 06:49 UTC",
+  "updated": "30/11/2026 20:54 UTC",
   "sports": {
     "bk": [
+      {
+        "title": "NBA HOY y resultados del domingo: Giannis récord con Miami, Wembanyama anota 40 y Towns suma 19 dobles-dobles consecutivos",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZTRjcGNyc25KV0JOS3NRRm9kNHRDWUR4bVU0VkF1M3pWOW5tOXVxUmZiNFZOYWxLd0VodG9WeWZFbVA5NXFjOURCR2tzc19TQnozWVJ6blI3MTEwdnd1ekdlU2llemtkeHRrMEpmOXBBUkJTdmE1dl9FdDFRSFp2cGpZWlRrVlRYa0tJaXJMa2dUbDEwdEtwQVVnMmtGWk1VWXlxMzZ3WW85N2dodVRKSW9sVFRjdmh1T0FSSDlFSFJCNk80S0R6dmQ3WlJqN0otZE9kVGlhaktFeXZEVjFleXZJd3ZBeUxWN0pjNndMWVl0VmtmeHVn0gH3AUFVX3lxTE9lNGNwY3JzbkpXQk5Lc1FGb2Q0dENZRHhtVTRWQXUzelY5bm05dXFSZmI0Vk5hbEt3RWh0b1Z5ZkVtUDk1cWM5REJHa3NzX1NCejNZUnpuUjcxMTB2d3V6R2VTaWV6a2R4dGswSmY5cEFSQlN2YTV2X0V0MVFIWnZwallaVGtWVFhrS0lpckxrZ1RsMTB0S3BBVWcya0ZaTVVZeXEzNndZbzk3Z2h1VEpJb2xUVGN2aHVPQVJIOUVIUkI2TzRLRHp2ZDdaUmo3Si1kT2RUaWFqS0V5dkRWMWV5dkl3dkF5TFY3SmM2d0xZWXRWa2Z4dWc?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1768349027546-d15a4c2d5488?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxyZXN1bHRhZG9zJTIwZG9taW5nbyUyMGdpYW5uaXMlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwNzIwNzN8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 11:03:40 GMT"
+      },
       {
         "title": "NBA HOY y resultados del sábado: Houston aplasta a Filadelfia, Milwaukee agrava la crisis de Oklahoma y Washington despide a su DT",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ185OUhNOEQ5WlJYWE50MXluQy1tYVNDeEdYV0dtdVA0bkdWMl9mQWQxVzhNZkVkNnY4aElVenEzRXFwZTZoSVhfU083QnlIWTNtdHg1ejZFVlExbjloenRKNllLWHpPTmNMeDU5c3ZKNXB1ZWNkTFo1QVhMU1FaU2FmZXRRYVFzWUR0WGk1NTVUaVZhMEItNW9LeUx5OTQyTUZlNWFSdHBfakZrcjh1WDZvZTR2SWI5MGo4WFA2T0l3U3pGNEFGcXJQVFowX3NudzNoWmNaYVpvZVpKa1JoUU9nTnlUd2FPdkc3UEZ2V3BFYUk4VG5DRTdiZWN6SVNpUFHSAYICQVVfeXFMT0NfOTlITThEOVpSWFhOdDF5bkMtbWFTQ3hHWFdHbXVQNG5HVjJfZkFkMVc4TWZFZDZ2OGhJVXpxM0VxcGU2aElYX1NPN0J5SFkzbXR4NXo2RVZRMW45aHp0SjZZS1h6T05jTHg1OXN2SjVwdWVjZExaNUFYTFNRWlNhZmV0UWFRc1lEdFhpNTU1VGlWYTBCLTVvS3lMeTk0Mk1GZTVhUnRwX2pGa3I4dVg2b2U0dkliOTBqOFhQNk9Jd1N6RjRBRnFyUFRaMF9zbnczaFpjWmFab2VaSmtSaFFPZ055VHdhT3ZHN1BGdldwRWFJOFRuQ0U3YmVjeklTaVBR?oc=5",
         "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1621446512009-fa933abd635e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwcyVDMyVBMWJhZG8lMjBob3VzdG9uJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDIxMzc0fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1621446512009-fa933abd635e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwcyVDMyVBMWJhZG8lMjBob3VzdG9uJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDcyMDc0fDA&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Sun, 29 Nov 2026 08:39:49 GMT"
+      },
+      {
+        "title": "Los Cavaliers reciben buenas noticias sobre Evan Mobley",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDNGWDZLeFBYdkNWdVdZYVJQaktPWE1OMGp4aHlOcUctTDdnQ1d4VFFHRjhuS2M2bTNlaVM1WG5OQlBLOHNMZ3F3Tl9aNzBsZ0FLYUhoWXdOcEZXNVd5ZWt2YV9OZGJ2cHFpaXZxaHBGTkszamlCU2pjaVh3VjFOazk2Tlh0b3NJSlJ2eWN3LTZaR0dneS1TcEdrNXFwWHBmWkxsVVg2elQ?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1576683564128-e4f3a22f231a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxjYXZhbGllcnMlMjByZWNpYmVuJTIwYnVlbmFzJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDcyMDc1fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 20:27:00 GMT"
+      },
+      {
+        "title": "Giannis domina desde el banquillo, Doncic, Wemby y Barnes arrasan en la NBA",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTRwQzcwMnhMbTdWVG80S21fWUhpTXJ0Wk16NVktTEJJUjMxeFBIci0tQl9qRGtUWXFER2JLdlRoOGpuNjZHQnMzOXNsMUNQcVFpMzRUUnhiQnZoQW5uelRZam12S3VoRnVnTHpMZ3BsSU9WVGV6RExDVzYyZC1xQVBvdkFHc0ViY3REV09pcG84TS1LUTZ5N0FmeGw3U1pXZTZHMDdZMlJBWTZEV01FYw?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1543586582-d2705c71dd3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxnaWFubmlzJTIwZG9taW5hJTIwZGVzZGUlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwNzIwNzZ8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 13:06:00 GMT"
+      },
+      {
+        "title": "NBA: Los partidos imperdibles del 30 de noviembre al 6 de diciembre",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDlKc0xqSGUzTktBNnRBb2lQY3pwSVpjZDUzNzRUaHViMEF6UEk4Mno4akxvZTBMdDJhTlRDZmtveW40bjlOUGdIckhPUWtfR2otN3FJQ3Jjbm4wNl9kcFRDUXNBdkR2UlNERGQzeTRqRjhJNWlPMWJJZVJ4ZV9TZ3FJNTZuVkw1ZGFHc1NxdktyZ0c5dGlQUmNfaGM4Qno4OFpuaA?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1781543981597-f90b4b9826a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxwYXJ0aWRvcyUyMGltcGVyZGlibGVzJTIwbm92aWVtYnJlJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDcyMDc3fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:36:39 GMT"
+      },
+      {
+        "title": "NBA: Las siete grandes sorpresas de la temporada 2026-27",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGNOeXVtZTNTOWdNVVR3TmhvWW4zdEZXaHRSR0lIRmgwZ3lURXpLUllYYW1hM0xwbDN1dDRIa2U0Y09hbW5QV1lSZVh0UWFOZjc0TkNEd1NmcFpMc0UwTGw5U015UmpCcVFBczZyNlEzbU13TFNJcU9OVXIyQ0hSNHF4N3M3LXFfZTBnU0twZl9NR1dLQTY2Q01HZ203cUNCRkp4TWkwbUk?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1626003573503-2e088d82c647?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxzaWV0ZSUyMGdyYW5kZXMlMjBzb3JwcmVzYXMlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwNzIwNzh8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:10:00 GMT"
+      },
+      {
+        "title": "Giannis Antetokounmpo no descarta ser suplente en el futuro",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdXZkUm5EYW9tN1A5U09rdkNfanBTVkc0WG9jSHBXSTMyMzN5MU1JX0VWMGJCbS1HYkppRXBZTnl6bU5ZMWVRYlJZUlREUmcxd2FaZHVCVEV3ZFRXaTN1cjB5STh6aUdBeTJfUmRUazNGZlRybGExRWxmTW90WUQwMjRpd1Q4d2k4OUdIOG9UX21PekluYnZuXy12T2tMMEszdFctOQ?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1543586582-d2705c71dd3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxnaWFubmlzJTIwYW50ZXRva291bm1wbyUyMGRlc2NhcnRhJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDcyMDc5fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 16:52:00 GMT"
       },
       {
         "title": "Wizards atribuyen despido de Keefe a la falta de esfuerzo",
@@ -24,39 +66,18 @@
         "_pub_raw": "Sun, 29 Nov 2026 16:31:00 GMT"
       },
       {
-        "title": "Washington Wizards dan las gracias al entrenador Brian Keefe",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPendlN0p0VjFVamJic05IaTNYS2V3OHRoNUs0UXBSZk9ldXh3ZUVkN2N3NW5UaGNTcGpua2VrS2FnYXNOWDZiVzFEelZBR2tUZXRtVldQRDRDZ3lUZDFOT3VvVmNCSnB2dnN2Q0JIOThHVF9DZUNjYjRsWXdFMnFaaGVGcGtRUTNrY0RLaV80QTFKaUdvaUJ0R2VHeDdrTWxTcE9abzgwWVZqWU5wWlE?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1581852549708-72910bd52cff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHx3YXNoaW5ndG9uJTIwd2l6YXJkcyUyMGdyYWNpYXMlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwMjEzNzd8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 05:23:00 GMT"
-      },
-      {
-        "title": "76ers sientan a LeBron y Embiid contra Rockets por manejo de lesiones",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdXdWYlhuR1FaaTJLU25jb3NIeFBackhqMmRnV1JrN1FPTEJUMGdoMzkzTHhfYlEwbGlmNnllWHo5dk9pemxoSkZ0bEoyTzR5cENCc2VDeTk1bmt5d2RjVVR4aHVfRWV4ZEE3MVVzblFpLVAyVzRXak9Vb092UkpuWGFySzNUNFdnSmxvZzFKVHRZZ3A1c0Z0NFJ0a0htamtLUmRxRU5oQW9OZ2VoX1BhZE1LLXZVQQ?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1752166672712-b9e144618d46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxzaWVudGFuJTIwbGVicm9uJTIwZW1iaWlkJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MDIxMzc4fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 23:42:00 GMT"
-      },
-      {
-        "title": "Luka Doncic tuvo un cruce, con empujón incluido, con un fanático de Spurs",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEJrSnlSQ01QVlRmbVhxcGhwTjRaUEV3WFByNGhVdUN2ZGduNm40OEcyRzdHSWtocDNJUGJnUG1mYXljNndyMkFRMVJEOTNvdGtBX2ZMY0IwT29ZUU5hck9zUDRvN0xNM3gtbFhZX0VOX0RsbEpWVmp2TEkzMWk3RS1xeVQtTVJuUUwxQzFQTHpveUNSaDhQSGY1ckgyOGNIaXZrTkQzdG9pOHc2X1E?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1586276568683-643138eac270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxsdWthJTIwZG9uY2ljJTIwdHV2byUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NTg4NDAyN3ww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 13:42:00 GMT"
-      },
-      {
-        "title": "Los Spurs eliminaron a los Lakers y Giannis dominó a los Knicks en la NBA Cup",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDlkMzVza0ZndDJVcUdfbG4zU3ptc3BxeEdRbFJmbjNYWHYyQktlMnYwbUwyN29pUVdKZC1FMGpIVXdNMU1kTWRoTVkydEdqZkpwa1BGV3VfUzI2SnlxUnRwX2ZHOWxxbmt0VWp1QTQ0T3lRMW9mU1c5RjZFSlYwMXdzYmFtOVZ0R3R5X1VyNWlKTnlPOVlzTHEteG5aTll5ay1DRkdmMGQ2STNOeVE?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/flagged/photo-1577416382957-aa8cdff2483c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxzcHVycyUyMGVsaW1pbmFyb24lMjBsYWtlcnMlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTU4ODQwMjZ8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 11:52:00 GMT"
-      },
-      {
         "title": "Luka Doncic es empujado por un aficionado tras eliminación de Lakers en NBA Cup",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3E0ZFRuZW1Uc252UGZyVEZ0RjRuM19oUlY2dm51c1dOaHRmYUtUdGZtQWFVdUpac3JIYVRyS1NJaWlkeE83aWlaYjhKNFFrWG5SV3d0MjRKaFZGOUFoVHVGR25JV21DeDNNVUFOYVYzdGpLZktKNWhnYV9ZbGxQbVZ2T0J0X25BTzJyTkV1R2E1SHhlNDhrMHRBYk8zN3ZhbVRWbzZlb1IzeTdpMzFTV0E4WjB1a0pn?oc=5",
         "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1615920120387-b0fe9254526c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxsdWthJTIwZG9uY2ljJTIwZW1wdWphZG8lMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwMjEzODB8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1615920120387-b0fe9254526c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxsdWthJTIwZG9uY2ljJTIwZW1wdWphZG8lMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYwNzIwODJ8MA&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Sun, 29 Nov 2026 19:09:00 GMT"
+      },
+      {
+        "title": "Partidos de hoy 30 de noviembre de 2026",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWxRQk53RldNbkRCQ0FNWlVqcExBcV81MXFKRzVCUGZQTTYtbUNFR3RqQnZNNzFXRzBBSzBDaXRkbkl5M2pRT1J5czhGQld6NUtyZE5CZGpxbjFKbHpET2U5Nnc1QU5jU2tJUU5rSGh5aC1PZVBCQ2QxdVpVOFZYUTNiZE1zNXk5eFJBWFhjQWZSSnIxYjRDem93?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1604672939762-2d4202ff58e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxwYXJ0aWRvcyUyMG5vdmllbWJyZSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjA3MjA4M3ww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 06:45:33 GMT"
       },
       {
         "title": "Sacramento Kings vs Nueva Orleans Pelicans Diciembre 2026 — NBA",
@@ -66,26 +87,26 @@
         "_pub_raw": "Mon, 30 Nov 2026 06:01:45 GMT"
       },
       {
-        "title": "Oklahoma City vs Nueva Orleans Pelicans Abril 2027 — NBA",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkxPcV9nSnZrdzZYWnB4RjNNTFBXd3dHOXY4NTF5bC1FWlBpT09BLVpvNjJhSnZ6U0pJMVpVVDJuY04xdUlzaWl0R29vQmFrQndjVEZGczRiYnZmek9QdldmSFFoOGFNNmF5TExVbTc1TDBucm5mTkVpb243Y1VaVV9mQThsQWphd0FfRHZOQTR0bWhuRlVPak9zWkN0SlBMM01iZA?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1519876217051-4449feb0b589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxva2xhaG9tYSUyMGNpdHklMjBudWV2YSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjAyMTM4MXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 19:54:18 GMT"
+        "title": "Tic tac, tic tac... Ya está todo encaminado para la venta del León; pronto habrá noticias reveladoras",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk02cEhzSEJjMWNmYVZzRlJxSlJlWWVHRGhmZWVZbjV5c3Azd1RscnN4SVlvTG16QXhYX29XZVBFRllvZnFsZTB1RWxjaVdBVVJLOGU3aDY4YUY3d2xVYllITmlVTnhINWpRY1NiQ0xuWFg2blFFVVlCM184UGgtNjlyNkJLbnVZVXBzWVVEa1J5NTIxbUVUWFRXbw?oc=5",
+        "date": "29 nov 2026",
+        "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxlc3QlQzMlQTElMjB0b2RvJTIwZW5jYW1pbmFkbyUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjA3MjA4NHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Sun, 29 Nov 2026 23:38:38 GMT"
       }
     ],
     "pd": [
       {
-        "title": "Resultados de los cuartos de final del México Major Premier Padel 2026",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFlkMTZVd2Z0NGZ3SHROQzVoeHpvNGVQVmcybzNiM1hudWo0SmRPOTVYT2N2S1pXUG1RLVlzd2ZOcGFtOVdlc29hR3lUdm40OGpDeFgzT01icmtvZEtEMFhJajU5Rmk2VkFiZi1sYndMdDBibVFQbEdoQUN2T21vV2xhQjd5S1dacjRoNTlVWlY0eGhTNWZuX2drazEyek0?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1672223304811-91699ce2fdfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxyZXN1bHRhZG9zJTIwY3VhcnRvcyUyMGZpbmFsJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk1ODg0MDQyfDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 08:11:00 GMT"
+        "title": "Resultados de las semifinales del México Major Premier Padel 2026",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NjWl9oOC1Ec1hDSHZTdndXcF9RZlpncnRsT3ZHeHBqTXR5UmIwa0d6OWhpa05KcXA1TUdaTU1TZDZKVUdaeDJ5dTNhaU1LZFh6Tlk0YWl4NzY5amU0ZEpWRmRpclhic1VnMEx6ZWFVSmlIZE5EWXVxeVN5Y3F5aENLeWxIcTdVa1RIUTFwSHlVcTNnWENmcQ?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1582412786662-84de0f923f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwc2VtaWZpbmFsZXMlMjBtJUMzJUE5eGljbyUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjA3MjA5Mnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 09:33:00 GMT"
       },
       {
-        "title": "México Major Premier Padel 2026: horarios, resultados en directo de hoy sábado, 28 de noviembre y dónde ver por TV y online",
+        "title": "¡México Major Premier Padel 2026 vuelve a retrasar la jornada!: horarios, resultados en directo de hoy domingo, 29 de noviembre y dónde ver por TV y online",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2JMeG0wRTFRM0E5VXA4bS1PMEZSNks4NDNTcDNzZHU5TjZuRDQzRXZVRDNCYnp0Z3dxWTdjaVo4Z1BFUGphQ3N3SnJJQnRpcURkUmd4OW5IOGw1bGpreWlZMWVGVmU0ckRNOTJPTmtaX29XUXNnX195SWUzYWNJaDZ5M1BmdDDSAYcBQVVfeXFMUDd1ZFRPUHJtb0d0OV95VzZJelQwQmhpX29mdEkxTlNLNnV1b0tPTHN6TTdVVlFPY0hfSmI4VW5RVlcyNjQwaWRpMXVXZnRIVDh0dk9RYzhmbDRBWWpqU2dvMDd1bFdNaTRtaWY2TndNSEhaVGpjT2cxVVp3Z2YxV0lnSnNpaVZr?oc=5",
         "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1582412786662-84de0f923f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxtJUMzJUE5eGljbyUyMG1ham9yJTIwcHJlbWllciUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjAyMTM5MHww&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1582412786662-84de0f923f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxtJUMzJUE5eGljbyUyMG1ham9yJTIwcHJlbWllciUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjA3MjA5M3ww&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Sun, 29 Nov 2026 19:56:34 GMT"
       },
       {
@@ -96,174 +117,174 @@
         "_pub_raw": "Sun, 29 Nov 2026 22:27:17 GMT"
       },
       {
-        "title": "Resultados cuartos del Mexico Major 2026: milagro argentino",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTjJMR0lQYlNLb2RRakpXR1pFUHBNUWhzSEVrQ0p0VGg3NncwMVgwcmoxalFQclFhOU9IeVBKZGRDUlk2NEVmZkZzQkd4bDh0UDBwSk9Rb0pyLUxvdVl0ckFUanFTZjMwdEZ1QVJkOUFqR3huMUhqVkxKTDRoem02ZGlNVDZwU3NoYkhZQ0J4WVpBQ0VrMFJMeGdZRlVabVRwT21oQmg5RkRkbDEwMXU1c3hXRHprUjhsZUtBZ0s0Mms3OFRDS213alhFZHU?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1582412786662-84de0f923f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwY3VhcnRvcyUyMG1leGljbyUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NTg4NDA0NHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sat, 28 Nov 2026 08:49:54 GMT"
+        "title": "Resultados de las semifinales del Mexico Major 2026: Jofre y Esbrí hacen historia y retarán a Coello y Tapia",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdzRaN3dQQzVpMjAzYjdaV0p5MTNCSVJ5VUYyQ0w1SmdfVG16OVNOS084YTBVOUIzX0ZFV1RQTVBpdEhCbkFld29OYVNlM052bDVsUzhDZTlDXzZCNEVlZEIwdllQTGZmZTN2aTNlanVDSmdyLXBNT21KWFpxUGxXOTJlOUFsYUlhMDk1cG96TEZtcWVrMVBYV0tWak42NFIzMEVBa1VYUGF6MC1IazUxdXlIbTVHODZLOFJNVlJoY1NsR2EyUmpjbXNXd184Q2dOUEE?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1582412786662-84de0f923f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwc2VtaWZpbmFsZXMlMjBtZXhpY28lMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYwNzIwOTV8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 09:42:17 GMT"
+      },
+      {
+        "title": "Esbrí y Jofre hacen historia y se citan con Tapia y Coello en la final de México",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlJINkZOc2hlMkY1VWd0NDJsWXBvLUNPRUVSMzNuSV9VazFINW1ab0RhRlkwX0ZJTWQ5ZXNSdm9RUV94cUhMbzY4UVhyQ0ZaTDhiNnJhQlp6SGJ0X05kVXQ5NmpWY09VeE12bTgxWVpnX21hYWhIU0dyblZoUXVjZEpYbURGMS1TaF84RGN6TnA3N1R2UzhEZEVJdEPSAZwBQVVfeXFMTWl5c25tLTR3b05CS2RpUW1mMEwyQlRRX05mUWY3ZnJmZUlPQ1pKcHZQaWVfOU05bWZERFpoMExZWUowRFdqT0l2MDkzLTRvU1ByYmE4ZHFGRFIyUllTclZ2QUh6OF9GZmdBVXBjZEoyMmZmaE5CLXh5UEZlcWNsTGJGTG42cDRSaUVuYU9pdmJIQml5TnRwUUY2R0J2?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxlc2JyJUMzJUFEJTIwam9mcmUlMjBoYWNlbiUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjA3MjA5NXww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 08:50:44 GMT"
       },
       {
         "title": "Brea y Triay confirman su segunda temporada como números uno",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWdkWUZxb2FKZ2UxT3IwNkRqZlM1aFBDMmtQZU8teFE3NDZMSWRZVU80Y2tsQ0tyMDFkNE9YdkY1blJfT0pYMThsSTZNaDV0OU16YV9KeFdkaUtIZmdGWWxQU3Q2OTVIajRKd0s5YXhpR2o0UmloUUphZTFtd01ZUUJVUU8tbmdXc2JQWWJUdk9iZTZR0gGUAUFVX3lxTFBHLWtCLW5XUENXbmVTVTVaMkplclFHcGZXLTVLQVlSLXBQM1NHbGFXR3NLd3lUbF9QaC1GOTFrZGFmd2xGaTVUamlLRWNEcmVKTk5ZcDYzNlp1anJNUllQSndkS3NXblBSU211MV82Z19ZMHNsOU9ZZDQtbFVSc2cxTWpPT1U5ekJiaUlvYVQ3UExkLUc?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1646649851780-d9701b7c3c04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxicmVhJTIwdHJpYXklMjBjb25maXJtYW4lMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYwMjEzOTJ8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1646649851780-d9701b7c3c04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxicmVhJTIwdHJpYXklMjBjb25maXJtYW4lMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYwNzIwOTd8MA&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Mon, 30 Nov 2026 05:08:57 GMT"
       },
       {
         "title": "La lluvia obliga a aplazar las semifinales del México Major",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0VxeExwQ3RLWVpveGdEQ0JmekUwM05UcFlGdklNWVpfVTBJRkppejhPdFVBUGw0cEpqRTZ6VDBjVkVzWTk0UVlyYk1FTmVpQS1VYlNFbWxJNjNVRC1VVnVTUUp1bmx6RF9saU9yWlVlXzNnREdfOVlUYWZDZTFHNm5xb1ByUGo4bFFCV0FYTTFXYUpS0gGUAUFVX3lxTE5EdElNdlVTX3BxQXJOVERaZHRtR3dDYzU3bjRSTXBFMDFpYXBOSEowQk5tb2VlYUZuY1ljb181eVJyMEtvVDh2am5IQVlpMnVGVXFsRy11TkRnaDlvd2VxNlREVWt0TjNyYjFLOVRRVm5CZHVpTGd3MGNHOVoyLXhjM2ZQaU9vUEJmQUFaU1NqSF9HZTg?oc=5",
         "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxsbHV2aWElMjBvYmxpZ2ElMjBhcGxhemFyJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MDIxMzkzfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxsbHV2aWElMjBvYmxpZ2ElMjBhcGxhemFyJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MDcyMDk4fDA&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Sun, 29 Nov 2026 07:06:48 GMT"
-      },
-      {
-        "title": "Sufren Triay y Brea para defender el trono y habrá pleno de favoritas en semifinales",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTNnSlpQWWVPYlJBYy1uLXN4Nnp4NHp2TGoycHQ3V3NiS1U1ZndUdFNmWXNfUXF3UTAtOWJKb252VG5uSmNiM3lGNmo4ZC1XMS03dHNzODdyR0Vaamw4Y3MwdURBUXpieHBjV0NpQWZfMGtrZTl5M3RrOHJaM01td2k5YlRPd1BlSzlINWhqbU9hMkRwOG02c0RjYVhzbm5GcTgxQkktSXpiRE9xME5B0gGvAUFVX3lxTE1ZRFJUWUdJRDNDVEwwNzI0ZW51ZTRKNV9haFo4S1lvV1JtT3RxYWNyMXhhNU9fUkExUkZVLUFLTUJTcTFtTzJjNGU3Q0djWXFMUzVUamFIRm9FdEpvenlnNGhsUDBmTXp4ZmNlakhPWWFzWTIzREg4SmQ5a3pBaUpOUUNyMDVFRXE5MEFSZjNVWmZ1N1hzZlRaTWRLb0RvZExVeDVrOHV2Z283cG9IT1E?oc=5",
-        "date": "28 nov 2026",
-        "image": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=480&q=70",
-        "_pub_raw": "Sat, 28 Nov 2026 07:28:51 GMT"
       }
     ],
     "fx": [
       {
+        "title": "Casa Pía vs Braga en vivo la Liga de Portugal 2026: transmisión, goles y resultados de la jornada 12",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUIzZnlLYV9uWGg0MnlzMnljZE5wVjctTDI0aHpjeHNoVTJ6eF83TmplSlRRaXVwU1hXYjNIeTROd2hLOEVQN2tSamVGc2h1NzJlUmhTcGpvN2lGV1lnN0k0RV82bmpWVndCMjJRbUdnRi1LcUNzSWRHcXE0ZUpuMGtwUGcwdEJ0dHlxMC1IcXlLdWJxRnk1YkZDNWNNTTVudUhGbzBMekh1NHVXck5DY0lVZV91c1lqLWc0R25sMnMtcWprcm45NjVXMnFnMkY4?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1698786038024-760d2ecfff5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxjYXNhJTIwYnJhZ2ElMjB2aXZvJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjEwN3ww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 18:52:46 GMT"
+      },
+      {
+        "title": "Benfica vs Famalicao en vivo la Liga de Portugal 2026: transmisión, goles y resultados de la jornada 12",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY3NkbXJsQ0ZUVFMwNmJKRUN6UHBsQjE1bDBvaDZKX2tXWVlrTXR6V3dwQmZOWUZHUVFtd1Q2MV9OdS01cHNmUXlVaHBzcUE2V3JuN3U1cm1OYWFqWWF6WmtNNWVFU2tRRS10WWk4MDlYZTRZZGh2WGVKeGlOWm5nVElSWlhqSDZoZWxlaXk2cld2X0pRTnBIRXV4c1J0S0JhWkVkbWx4V2tVQkQwY1cyYUw0RU5lS21jTHZvY18taUItbUJFNFRfTVl1N3FYMUVwaGpOVg?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=480&q=70",
+        "_pub_raw": "Mon, 30 Nov 2026 18:56:04 GMT"
+      },
+      {
+        "title": "Liga MX Apertura 2026: Cuándo es la Liguilla, equipos clasificados, eliminados y formato",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUkRLako4djdnQ1Qya2xPMmUyZUUwcWFBOXNMY1J6RHNnQ1hHdTI0M1dVMHFvM3JVbUlnRExQRTg5YVpYNU12dnlQeG5OUXVrQlNpZGdYcW1iZ0xBYmNQMVdLOEVKckVCcmVKYTFXdUllYWxoLUdFTk5ESzZSRERNNi1B?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1542339754-fe63b8476ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxsaWdhJTIwYXBlcnR1cmElMjBjdSVDMyVBMW5kbyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwNzIxMDl8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:22:00 GMT"
+      },
+      {
+        "title": "La Liga MX definió los días y horarios para las Semifinales del Apertura 2026.\nComo se había especulado, los duelos se disputarán entre el miércoles 2 de diciembre y el domingo 6 de diciembre, tomando en cuenta la próxima participación de Toluca en la Copa Intercontinental.",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUl9NLWtxdlRaV2k5cURMbTNmVElBYWV4NENiNWcySHY5ODhCY0h4YVhfSFprTDVSZm9tNm9OU2pWZTVRSmlWM21waktzTGYwUDJqU0RRNVl0THVVOXZQLUNnUEliRDhYeURfVk9sSkdsMmd4SXVsRWtLaTdFZ01uMnVuaGdEZ0RMWkN2T2diQk1keDJZcmRsLWdhNEljRUlfVHRidTZYeC15MEtLQUFuQmdQSnp6TWFLSTBqVGoxVF9TRU5jYTJUSmtFVW9PZEFoYWF3Qzcwb2oydThBZGlYSU1TOVl1N3JZUUxoNGw4dGc?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1762541024437-34409122c745?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxsaWdhJTIwZGVmaW5pJUMzJUIzJTIwZCVDMyVBRGFzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjExMHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 20:30:19 GMT"
+      },
+      {
         "title": "Juegazos: Así se jugarán las Semifinales del AP2026",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0Y2VDVnX2p4bUp4RlMybGxST2VPWXNxRW45d2hrdWktMVZtamJGSjRuM18tRzBWQXdmZGR1RzZhTlZIVUhidGRRZFU2ckQ1WVB2VjlRQV9IbzJFUXBnLXJzZlRnRDJ5WTZBVkRUa1owQ1RYa2NUaVhqOTVueHIzdmNFX1pEVVRFbkZIUGY0SHFMUVI1NDd4Z1d5SmpFN1VPQkFv?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1698786038024-760d2ecfff5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxqdWVnYXpvcyUyMGp1Z2FyJUMzJUExbiUyMHNlbWlmaW5hbGVzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjAyMTQwMXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 05:50:50 GMT"
+        "image": "https://images.unsplash.com/photo-1698786038024-760d2ecfff5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxqdWVnYXpvcyUyMGp1Z2FyJUMzJUExbiUyMHNlbWlmaW5hbGVzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjExMXww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 03:35:12 GMT"
       },
       {
-        "title": "¡DEFINIDAS! Así quedan las semifinales del Apertura 2026 en Liga MX",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lNQXROVU5haV9JQU41cU50WlhVS0VBeXVoN2R0Qk5OeWsxdFFjeWRDejhLa3VGVnVwWk50bE52ekszNUE0dWprRmRUelpWajk2aThreWJoZ1I2cDRoT1VVYVVtbEsxV2V3UXFGWW80ZDdrLTFWc1FMU0xGekh4aHc1bE1yN0J1MXJRLWdkTFVQdVROMWR2djk5RlpJWnZoYzJNOGVvVFJXRTVZUjZReFg5SkgxZHkwU2lQclVR?oc=5",
+        "title": "Horarios de Liguilla: ¿Cuándo y a qué hora se juegan las semifinales del Apertura 2026 de Liga MX?",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY3BFTy05d0VIR19pMFpnSVRjODA2NXJfY28tQXdtQjNYRUwxSW9nb2ktVjNLUzU3QkNLUGtGaVk2TGUtZzI5OVFOQ2lDNXR5S2JsQ1U5ejFVRm9lVlJMUTlIYlV4bFdxV1NjbGJUWnVsME9FR3UtLS1sS3RueENGbEdmd1B0LW9sWEg3YmdOSkIzZ3hyS1I2MG9UZWFpNnpSTlM1TWlaWmNwSG82Y21DS1oyNFk1ZTBnb0pIaDJVVVQ3T2pLd2JwR3dwcWIzMXNfQWZ1N2doeFJtY05mZnVsTXpB?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1674584233496-e77a8aed9ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxkZWZpbmlkYXMlMjBxdWVkYW4lMjBzZW1pZmluYWxlcyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwMjE0MDJ8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 05:17:00 GMT"
+        "image": "https://images.unsplash.com/photo-1537222961176-50d25fff78ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxob3JhcmlvcyUyMGxpZ3VpbGxhJTIwY3UlQzMlQTFuZG8lMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTEyfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:20:13 GMT"
       },
       {
-        "title": "¿Cómo quedaron las semifinales de la Liga MX torneo Apertura 2026? Partidos confirmados",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3JaUS16V0tLT1F6alY2N2s5dEt5eXFEcW5KSWxQV3BiTWNyY1NyTFlWM3lYcDRfbEhXaXRfQnI1aTZZdmVsaEViTF91REZxWEo5SUs2Z1lLNWQzREhEVlotbXFDdVhlWFdlMFVYZC1hdDF2c01QMHJiTHBETlFxUHpzajZyNHYyTW4xYVQ2RkdpQWFVRmx2cFhLTExRZEJRVjhRU3FENEtOOUFiR0VmdTJOX3d2dzB5WEhoUnhNb0gtc1JRRkZBYnJybS1KMDFDQWRv0gHuAUFVX3lxTE55eU1TazFfRU01cVBvcjNaVHRtTHYzQVQ2VGliYkhOM3dCSTlrZkVBWUJQTWVCR2o3X3VQal9fQU81SnlmZWJRZ3hNWGhTblNWQU84NnJybV9rUzRGTXZKcGZKRjNSTmxlZ0pPLVNSeks4V3dNNXNsTEFVbl8zdkQ4Mjc0d19XNVZTbExOa3pRT0V0ZHZZUXNoRVU3bkpZLTBoZ1pmNnBjemxzOXlQNzZWbTRNaS0zb1JUMjBtcEM0akt6Q1lHcHEyaEU2SllMZmVPNklwRHNEamhxT0pseDl1YzhFZ3FhR1k5Tk9hREE?oc=5",
+        "title": "Liga MX confirma los horarios para las semifinales del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3d3Q3VLbExMcWlibURMVmF4cVphYUVUMUpvZ1J5ZEhwRzVjUlZoNlUyd1JNbGJTanZCdFE0THFXWXZ1M1BTNlhSWXBJdTIxaE5VSFFRdzBkNGRwdlVWakd5bHRqMTdyZFdGenlIaG55WXVrc0hSSXV3WnJKT0pEY2N6b09qZzNndzFPUzRGcVhuQzRLclFwc0ljVlBlSkpndV9hVTlCSVdCVGFvSHlCRNIBywFBVV95cUxObENtQU1jeWZLRDRMaDI5azlTMFVVY2x4QjBqTGJQNG1EdUR5U0FrUC1aSDVDZVFqZHJmdXRDUTAta0JuRzJYc2hwMkIza2dieU5BRXpnMnRhd1lQRTN6eUkyd25XaDVSYnVyWFJzNnpBTUFMWU1jLU0xVTFLMkx6alZZVmpxNE9XcnduVkV3ZmJ5WVZ3V2FiSEtZaEhPczYwV1VRTS1hd0lCMFBaQ1YtdW1KYjluOFpCTWx6MXljX19ndllrTXpsS3o3aw?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxjJUMzJUIzbW8lMjBxdWVkYXJvbiUyMHNlbWlmaW5hbGVzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjAyMTQwM3ww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 05:04:00 GMT"
+        "image": "https://images.unsplash.com/photo-1762541024437-34409122c745?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxsaWdhJTIwY29uZmlybWElMjBob3JhcmlvcyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwNzIxMTJ8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:22:00 GMT"
       },
       {
-        "title": "Semifinales del Apertura 2026: Equipos clasificados y partidos definidos",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeHNsaFNydTNldzlmOERuNnZDX05zZnlRNU40aDUzRmVVS2dTbmZuaGx6R3lvWXVhQ3FrWUZLRzdvUm50cVd3QWN3SFpWakR3bVNxR0hGODcwaEpoSGxIUTNVdkFfOWdmMGdOT0tKSjNBOG5nNFpSWFRIbE1hVXNNYWZKOHE1NDVzeE1qRS1VUFM5RkhvX3pLTEF3UU85bWdVcDlBNNIBpAFBVV95cUxQb05PUFZ3NU5OQk15OW5oc3BWdXg4NndUNlFyWGlidnpHblR1dy1PUnJQaUdyS003eUw1M21LR1A2X1lJUXRGY3hvSW5Ka0VkcjhqTHE0Q3dKV2Z5bFZPUGM0QXdEcTI1NUh5RWdtenVoVGxPeHRfR09qa0VHMEJZVXNGWGpMdjVHV1l4ZnIya096VndyREZmVndIR25hQi13WVRpZA?oc=5",
+        "title": "Así quedaron las Semifinales de la Liga MX: equipos y cruces CONFIRMADOS del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS01CYzBQM0ZoOXQ2UWpXUFBfaEFkVzJlcmdseFd4TnJUNlNPM19VSVhDSnF1WWVOdWFUYzJkUjJMMUVzeGZJbTJUTFhzWDFTdzRlMnRVVDBNZUVIUGtXcDB4SnFpeWdodkRTQXJWbm5SSVlYQ1JtLUJmNXphcThhQ0VENDhvWTBsNXNHZjBqeU04ZGJWUWdxREFaZ0JxbFRfazZVS3R4SmFXOGJGUmZmbmN1WWNzNTc4eEt4d9IBvAFBVV95cUxQMTlWdTRId3VZYVI1MnJCMjd3ekhVdTBfWUtrWVpxM0ZjLXhVU3ZmT1Q0Nk5tRDJ6ZDRpZ1BEOThmcWljX25tWmp3bjRSSnVoT1EzemtnUWs1SHZfRjZoRXlobzF0RUMtV0JXbjlPZFd6SFR6VGdJeXBGdVh1NGRNMmRXTkF2elh2dUZBSDYzM0hpalRBbnBmeU9vVkJSa253MHJxSG9YVzdhUVlaVUJqclpHeTYwZ3J0Q1BNTQ?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxzZW1pZmluYWxlcyUyMGFwZXJ0dXJhJTIwZXF1aXBvcyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwMjE0MDR8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 04:59:00 GMT"
+        "image": "https://images.unsplash.com/photo-1520621547148-caeb79466a2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxxdWVkYXJvbiUyMHNlbWlmaW5hbGVzJTIwbGlnYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwNzIxMTN8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 04:53:00 GMT"
       },
       {
-        "title": "Así quedan las semifinales de la Liga MX: fechas y partidos del Apertura 2026",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObENqaXdNalp3Q2ZlUUhiSzVDbTMxdVY4Qm50WmYwaDZHTmtmeXdwUEhpTmwxTlpYUjlGcWJ4cW5BcF8yYWRMREdHbC1VS2ZXa2tfWXhBeHRRa3c4dWJpcnlBR2dtdVJianN0NmYtU2dPaUk5ODhsYUd1RXNTaDFDbnRCbC1wa2d0NHNtZTVScnA3MkMtS2ZNM0dYVHZVWEplbUwwbVRna0RFZGpKLVMyR1J2TGlwb2s5dWxzVjZrVzQtRHVnalMtcExiMUrSAeABQVVfeXFMTUMxOUF5ZWlxd2hkN2p6UHQzZHh1cUJrYTh4eDZKSlIzMWx3V25VRFAzR0hESjBpUnNYZkJqVExKOWRVOW5TV1ZObk1GWDN1ckN0TUdHSXp4WmxqZjBFSl9yb0hvYy1TT3Awd2hxNlZzckVWN0JhRk9EXy1aOU9sOEtuVV9sZk9VM2xtWDJHcWlNQTF1b09yMkJ6U3Z3ZTUtT2M4VmxnNVI5VV9iaGV6azMxMmNSRWw1UElTVVV6T21PQzFHbV9SeXZGcEhyd05WWVFjVzNCajdNMTlhOG9na0k?oc=5",
+        "title": "Semifinales Liga MX: Fechas, horarios y dónde ver en TV y online la Liguilla del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkFadGo0MHVzRGVPNWRFWUNONkNLUkVKeTJ0SF9UeDcxa2VDQ2laZTBXLUlGYk9RVEZ3SHpxclRZUHpJUDFSSEEzXzlIRlRpbnRRc0stTER5N1FaZnZ6MFlBT042RnRmY1hfeXI0NWo0MFpOUS1vbXk0V0RDR2ppNkh4QXVob3R1d2dRVFRMb2hUUmFIRmppSU51a2VSeXNTYUF4cWZfMjJEcndyYUhld1RQSkNBb1dacDBOVTFZOVcwTlB0TU530gHHAUFVX3lxTE1MVVY1Q0NJQnRVRU1hei0zWHFGaFZiSzV6c0lUdXZwZVRabUZBa3VJUG8yMF9Gc2JVY0tPb3hVMWc5WEZLZ2NLcHBPOV9PejVKbWNRSlViTmdhaGlsbDRZU3ltcVhmeUdFT01VMWNKWXFPdHIxMzE1ZXZJUzFQZklYd2hxN3B0bUtRb3hyWVFTRUQ0LWl3X1VYNTdHVVFtOWlfUDExdnB5eDlkZkNwS05XdGJWcW5EckRkMUZBd1RaWUc1clFtSUU?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxxdWVkYW4lMjBzZW1pZmluYWxlcyUyMGxpZ2ElMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDIxNDA1fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 04:58:26 GMT"
+        "image": "https://images.unsplash.com/photo-1674584233496-e77a8aed9ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxzZW1pZmluYWxlcyUyMGxpZ2ElMjBmZWNoYXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTE0fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:42:43 GMT"
       },
       {
-        "title": "¿Quién Pasó a Semifinales Liga MX y Cómo Quedaron los Juegos? Partidos Confirmados Liguilla 2026",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3ZJQllodHV0eTlTRjQ2UGZ2VzliMmloNENMVGUtV09OcUhsM1dCa1lVa2xpVDZWOGlUV3pXVU5weG9TYmVDTy03dkgyYnBVMUg0amhoQ0llaTFWV1BIejRsY09tRl9FY1ZnUG43S2E1MDFWWDUxaHhNajNNWGpsRjFubm0xRjFEc2xMYUVnMGZCd3pZbnRiRWxVRnZkTUk5T1NrVDI4NGlvYXdYQk9fbmNfd3RfV2djV1g4Q2ZZeDlDcmR4d01ncg?oc=5",
+        "title": "Liga MX confirma fechas y horarios de las semifinales del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXAzY0xQNGFTRTFGNGxTVU94ei0wdFNLcFBFR0IwZWNQMW0tZ3lQN1k1VVdwaWNwSWRBTXpDTWRKd2FrdFhwOUhKd3h6VUZfelUwc2U2MVljVU1wYmNtWFdEcFhXVmZUNVRNdXlxMVl0dzljSVQtRjJEMGpVMWtQZ0RHazMxdmFFNVh4aWktQm9oYnUtcVZYal9Pd1pxRHNEZWZwQTdNYXpjMzh5VERzU3JLWUR6QQ?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxxdWklQzMlQTluJTIwcGFzJUMzJUIzJTIwc2VtaWZpbmFsZXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDIxNDA1fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 04:45:50 GMT"
+        "image": "https://images.unsplash.com/photo-1542339754-fe63b8476ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxsaWdhJTIwY29uZmlybWElMjBmZWNoYXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTE1fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 18:42:31 GMT"
+      },
+      {
+        "title": "Semifinales Liga MX: Chivas vs Rayados, jueves y domingo; Cruz Azul vs Toluca, miércoles y sábado",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUXpaWVpSX2Q3ZDF6TWRwanNzQk9EWUtHOUFUNnVtcUd5WEpjLTNpaXFTTkxHSGk3b2N1ZzZLY0R1NUUwdjREeDB3V1Q2Y3NiOWN0WmpEUVhuQ1ROMG9ZelJxZTJ4WnpwTU5LYWNJZF8wejlfR2hYS0JhdDFTUTR3aXNZbWlTMngzVTIwSFdJVDNBMXktUFFNQUQxRDRHQWk0TmRoUVlCaW9OZHhZTmdYWkMwNnJ3NlMxNmlSTG5DV1ZDX09yRXE5bzBfQmVQUlFWWmcxQ3ZrYkliUlYwTTF4aFRWaDF6ei1yRVRJcjJoSHZ1UQ?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
+        "_pub_raw": "Mon, 30 Nov 2026 18:06:48 GMT"
+      },
+      {
+        "title": "Liga MX: Fechas y horarios de Semifinales del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW41RW4tQVZzZlQ5RWJ6NjlKTDRiWnlqdVlpZ1FBVUJjRUU0a3UzYlNZU2pNa0NpbWNvbGgzR2d2RmJDYW5YRlJQc2R6ZXVzdE95dTZUeXBZQ0QyRFYyNVRGWEVvejZuN1owQ2g5ZjV2bWFjMVlZUEdVb2JFeW5KXzdOTnE0N3ZQNFJnVVZmWEFORVZFUlZrQXZEdlZRUzAzeWJoRTZpSmg3cXc?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxsaWdhJTIwZmVjaGFzJTIwaG9yYXJpb3MlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTE3fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 18:48:29 GMT"
+      },
+      {
+        "title": "Así se jugarán las semifinales del Apertura 2026: Chivas vs Rayados y Cruz Azul vs Toluca",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTNxbS1ETnV4b0dyQ1pDR2tQRlhqZnVlVVV0amx4VV8yUkFhZkptemE5dWFyOExVM1gtS0V1T3VPX2VQZUVrOXh5WkFZaGtrVjVuRFNZX25GRzNIUURXQklSRmQ4UE1YZ05ITE1iWDl5WGJvLTFmd2ItNHdnRElMQU1ubG9rbl80MVNuRnVoZWNadHhISzJFWkVMWndTT3FmdkJtclhRa0ZGRXBDSDhfUTR5T0ZGMk5fRkJXYmVJbmZqelBRc1RQaEYyY0FBSHpVYUVsLUJNUHI0OGIxanRKNTVfWQ?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1520621547148-caeb79466a2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxqdWdhciVDMyVBMW4lMjBzZW1pZmluYWxlcyUyMGFwZXJ0dXJhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjExOHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 06:03:00 GMT"
+      },
+      {
+        "title": "Liga MX: Fechas, HORARIOS CONFIRMADOS y dónde ver EN VIVO las Semifinales del Apertura 2026",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVJQQndjeTRqMmhYZDJmZFFwNVh2V1JEdnZOWjVCV0ViNkNDQVFzNjd0dUY4MFZ5SnhqdnJ3c0htMjZnRlhTbFFqNExVeEpEQ0dBZTl1SkpoVTJSRUtReUI2Vng3cld0R1l1ZmxEX29pblVjM3BKQXc5NGZrRVZ2TTBCMWV4UGZzZ3Q4UDBBRk44amlMMFhRd0xSZkdWTDg?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxsaWdhJTIwZmVjaGFzJTIwaG9yYXJpb3MlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTE3fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 17:27:05 GMT"
+      },
+      {
+        "title": "Semifinales Liga MX: Fechas y dónde ver Chivas vs Rayados y Cruz Azul vs Toluca",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWsyRy1pZnRpT3ZYell6ZTFCS2hxejBreU5mQVZua3JPdFFwbFJpd29lcjlmd1lpRk9hS3Y3Ym1rU1hNM1ozaTh1VWR1MlNMaG9FUlU1Q1dHNVZCVlg0blhEcnZmMW5rWEhVWlVPbG9UM3VtcFdxbjNrX2tIVGF4TnVCdVFzdVRURXpGUXdjckdIR29MM3N6NkdnTTZWck1HNXc?oc=5",
+        "date": "30 nov 2026",
+        "image": "https://images.unsplash.com/photo-1674584233496-e77a8aed9ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxzZW1pZmluYWxlcyUyMGxpZ2ElMjBmZWNoYXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDcyMTE0fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 03:40:23 GMT"
       },
       {
         "title": "Semifinales Liga MX Apertura 2026: Chivas vs Monterrey y Cruz Azul vs Toluca - esto",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFFWejdTWDlaVGFCeVd5NGpDZUgtMFFOZmJuV3gzd0pUUWJyM1doaFNtU2RWR0Y5VndWeE1kTXpJaW1Za1VDVFJEMWEtVHN5SVJQV0FOTjVHcU1EWmFIVktqVDNrWnJ4aFk5U2NQdzN4RGM1dnJwN0Q1RTA4M1RHSnJqNmVFY1A3akpDYXhCYk5udXZpZGFNUGp4ZjE2NDdadFZWWnhzaFZ5ZVZXUzlaOW1PVVFrcFU?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxzZW1pZmluYWxlcyUyMGxpZ2ElMjBhcGVydHVyYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwMjE0MDZ8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 05:17:07 GMT"
-      },
-      {
-        "title": "Liga MX: Así se ven las Semifinales del Apertura 2026",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW41RW4tQVZzZlQ5RWJ6NjlKTDRiWnlqdVlpZ1FBVUJjRUU0a3UzYlNZU2pNa0NpbWNvbGgzR2d2RmJDYW5YRlJQc2R6ZXVzdE95dTZUeXBZQ0QyRFYyNVRGWEVvejZuN1owQ2g5ZjV2bWFjMVlZUEdVb2JFeW5KXzdOTnE0N3ZQNFJnVVZmWEFORVZFUlZrQXZEdlZRUzAzeWJoRTZpSmg3cXc?oc=5",
-        "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxsaWdhJTIwc2VtaWZpbmFsZXMlMjBhcGVydHVyYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwMjE0MDd8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 06:43:23 GMT"
-      },
-      {
-        "title": "Semifinales Liga MX: Fechas y dónde ver Chivas vs Rayados y Cruz Azul vs Toluca si La Máquina elimina a León",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWsyRy1pZnRpT3ZYell6ZTFCS2hxejBreU5mQVZua3JPdFFwbFJpd29lcjlmd1lpRk9hS3Y3Ym1rU1hNM1ozaTh1VWR1MlNMaG9FUlU1Q1dHNVZCVlg0blhEcnZmMW5rWEhVWlVPbG9UM3VtcFdxbjNrX2tIVGF4TnVCdVFzdVRURXpGUXdjckdIR29MM3N6NkdnTTZWck1HNXc?oc=5",
-        "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxzZW1pZmluYWxlcyUyMGxpZ2ElMjBmZWNoYXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDIxNDA4fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 03:40:23 GMT"
+        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxzZW1pZmluYWxlcyUyMGxpZ2ElMjBhcGVydHVyYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwNzIxMjB8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 14:52:36 GMT"
       },
       {
         "title": "Cruz Azul y Chivas jugarán semifinales sin su papá América: Que pasen los memes de la liguilla",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS05NTXZhWmFhRmFFRzl3UUNCN0ZrckM4eFhfMzA4dWtmcDZDQnBGWEVXOHZta2I5X2lIbTJhZUNEVU5yNUVPMWlwZE53OGZkdEhGbzhNSjQzMFZ5RVVlbFhXZy1Oc0hUWFgzanMteVh5Yk9HRzNtMkJ1N3Iyek1STnMyMU5WeEpSNmI3X010N1o1TG0tVDVTZldaUDlIU05V?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=480&q=70",
+        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
         "_pub_raw": "Mon, 30 Nov 2026 04:52:45 GMT"
       },
       {
-        "title": "El mensaje de la afición de Chivas y Cruz Azul a la del América",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlhaSnpDVWdnR0tfZlJTZ2JqZHNoeVd4R2hJUVNJRHVKVm1lcHJTZk9kM1RKREV0T0pHZE9yLVZXYTZZUkxIYV9rdlg3eVB1UnlRR3BVa2pRM0VkOHJMZkFsOTF2T2p2WkdkaU9Fd295RkhHQXZYWGNDdnFra3Fic2xNT1Z1b0ZsNk9zQjRPTHFQcXVNSURwSURfZHNoc3NHQ1JEX0d30gG6AUFVX3lxTE56QVUtY0xPa0Z3djNXUE1rRDk0ZmQwYUhKRTBKMnNZblp2ZWRUZHNCcjZZZ3U4cnRTQVBzclVacVRkajZlTHhqNGY2THpHbWIyN094WGU4UTNsejgwNzV5RlZVNldwbE41UXpoZ0IyYVhHcHJJRDUyZ0xjRjBHNl83MG85SE4xQzZHeGRGX18yVEppRnAwUnY4ak5CTWZVS0Q4QldUdmM2d2FSNFZKUWJidkF0ZXBVWHlNdw?oc=5",
+        "title": "Gilberto Mora, la joya de la Selección Mexicana, disfruta de Los Cabos",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVRocEJGUGVhNG9EeTdCQVhRSjVQVHN4TzVQUV9hR2haWm1qdDlHVFB5bncyT2lPZEYzdVJZTTMtYS1oeTgxbWJFNDhVdVM0aTVJc1ExQ1g2X29YTWRYVFhVTk9YVl9XTFV1SU1DMGx1XzFUb0JJZ3Boc2xkQWtfZmt6cHFMOGU3eEtmLUpmWjBNcTlMcTR0eDZ1WVFNZ1NQeXU1aW1IM0dZR1VoU0pZ?oc=5",
         "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
-        "_pub_raw": "Mon, 30 Nov 2026 03:05:41 GMT"
+        "image": "https://images.unsplash.com/photo-1617337331555-d5ce4bdf39dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxnaWxiZXJ0byUyMG1vcmElMjBqb3lhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjEyMnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Mon, 30 Nov 2026 19:02:06 GMT"
       },
       {
-        "title": "Jornada 14 de la Liga: horarios, resultados de los partidos y resumen",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1hhMG9GZEJFZktuQUI4X3paSGVyX29jc0dJYk1yRWxuQXBwekJ6RVlacmx0ai10X0FsS2x0cVJvQmR3SVVmaUFJd0lZZkNCRE5tcUVQejRtM3dhTGJhODZpb3Nwd1ZKQmxPMk0yRXZrMXdTWTdmSDFrdjNKSGRyYUE0YmlPMjRBeVJoRkNuWnlpYjR0WUZ4bnY4Y1p5eXZtUjdOUXY5VnJLOThYN1BzVzlhSzZ1NlA0ZEHSAc4BQVVfeXFMTWF1MElPYVdnVFVBTFB3dlBIeVdDWkgzRDJwR2djODBhVXVlcFQyQVF2UkxfNmhUckpia0dSajUzYWgyMHZEM2lDc1V4a3FDZE0xSW5NdUtaUno0c3NmUW8waHZGdm1ZeGFWem1FeVc3MTJBNVJENFVYdlhvZWNVSWlnWHJRLWlIOFlqZzd4ZUpzWW9zeEk3bUxDclp1ajVPT0o5cnR5cWJ3dXBkbFhCOHBSUkM4TEVSd0FwZk9YREcwcGx0T2lpOFNqWG5zaFE?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1542339754-fe63b8476ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxqb3JuYWRhJTIwbGlnYSUyMGhvcmFyaW9zJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjAyMTQxMXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 15:49:20 GMT"
-      },
-      {
-        "title": "Raphinha firma un triplete y el Barcelona golea al Deportivo para alejarse del Real Madrid en LaLiga",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWNvdV9PTTA0aTdwUlUzdVNYVzlfNV9ZWl9tS24yTFFRZ3RXUXBfQi03aU00VFJxUUF0WFZLZ29yamNPb01Cd000SWZ6YkExMlFuVmRMSDYzeHNqZFlEc25zOExXTENfcEhwSUMwc1FlMDlOLVZLeWQ4T1dHT1pUQmR6bktoVUE5MDcxWVllRFVpb29yY0swR2tiTVNadnJobVlCeTJHQlQ5UGxOdVpnMWY1SjhXTkxSRjBsQlRhUi1xcmhHXzZ1M25CODNwQQ?oc=5",
+        "title": "¡Histórico! Tri Femenil se sacude ‘malaria’ en Concacaf W Championship",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1c3WkFZNWtIbTcyUV80VDQyWlZUVGpIR3RwNEd6cjJrZzRkekR0WDZrVUI4eFdyY2ItcXFTU201U3Q1a00xbjNVN3hlcnI0RUFCVVlPYkVrcmFDVWp5SXBzcDktbE03RmpxRkFvTFM1aWMzMmV3YUxfcVZ6ejV0MWp6UmQ4bFBPV0JUQzBKWXIxem83cHBNZWlOUUZwMDE0X0FLX1FsVm1wLUVuaTBDNUlUbVZIZFBiamxKNDR3?oc=5",
         "date": "29 nov 2026",
         "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=480&q=70",
-        "_pub_raw": "Sun, 29 Nov 2026 17:17:32 GMT"
+        "_pub_raw": "Sun, 29 Nov 2026 00:41:28 GMT"
       },
       {
-        "title": "Partidos de hoy, domingo 29 de noviembre de 2026: programación, canales TV y resultados en vivo",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXItVzdZQjNvdzVybTdVdjk0ZnM0RWhIQWtNUXFpeGFWUHZzNmV6eXVra2pKQzRvZ0NHVE80TnNpdFM0STFsNGJfLTBOUkllSFhiNWlhZGNseWRkMTZmV1JpUTNlQU5UTUtNSlhrczNQQVdHZHRoWWVqSFJkbjgtOXR2Rjk4Y0NIcW1wRHFnX1FlTF9xR0JLZmR6RnBpemtRME5lb2R4NmRIcklkSGVVYThuVXF1MVp5NGtHbFZ1UF9vVXEyVFVoaEZQTnF0SXdWWDNwMFpISXUyQdIB9AFBVV95cUxOTHNTcGtBYVJuNmlERUt2RThkWVZIUFlHdm83aTZnVm96V0ttU21UMTNtZVk5X3lzSmFNWVNYUE51Y1RjUTVYbUU4VFlzTTZRSmFaMlppSW5UQ3RjVVFTeTFkalpXZDhXeUNmT0p6YThaOU1zUFBDbWJvOTRmT3JUWmJWOWE2MFVMODJhR0JubWxnQ3ZMOGVrWU84YlllalRPdWswaUdPdk9HVXUwZU5sTHlQelVVemY2M05BOHEwM29qYi1pend1MzZOaGJHaE9iT2xSOEtsQmRIZlpiS183alN2ZU9nbWF6X0Z0dlhBSmptUUpR?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1609779858641-af32f73effa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwYXJ0aWRvcyUyMGRvbWluZ28lMjBub3ZpZW1icmUlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDIxNDEyfDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 18:30:00 GMT"
-      },
-      {
-        "title": "Celta de Vigo vs Villarreal: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlo2VFo3RExsQ3J4NFE0WnBSSGtEWURYb1IzM1NDci1MWFlBWVBSX091NEM4UU1Da0dia1EzWnlmVFl4cHREZDc0S05aQ1NUTVdROWdpdGoxTmEyNGp5RUEzMEU2U2FfWjFSWHBPNXVUOXQ3QkxlZUdXZ0tKci1VZjhNOG1tRE5tTlAwMjRYMk5TZU9DT2R1N1JJODFIMEpJMkN1LVpFakoySVhraDZETW41ZDBzMks1WHViOEFIMzVXWjU4elZnRllPaW9lSURkc3J4ZDN6bU9KLVNNdC1J?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?w=480&q=70",
-        "_pub_raw": "Sun, 29 Nov 2026 11:26:57 GMT"
-      },
-      {
-        "title": "Resumen Deportivo-Barcelona: Un golpe de líder (1-5)",
-        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQazFrSTdPVENnaV9WMEN2aFp2XzNKWFRWczBvS0ROaGNOUDR4dWpQOW1LdHBKa0w3NGhjMzc3dmV2WUtOVjd0MjZCTlBPbDlzWkdyckZjSjVvQ1ZCdmJjUEtYSHRHajNKNE9LY0NWMlVjMVFvdUEtakdrWk1nN0pVOVB3T0doOFlkbmFvNTVTeHE4MjFYd0djLTlwNTZpQmVlakxhaHZ5YjJ5VXhOTy0yVFRsUEVNQVk5QWs0ai05U3lIZW02MGdGNG91VTRBN0NmWDFzbk1uU3FEQTJiZmhLclNVMW96amx4WFBqbXNCS1FicEoyYlIyaUFXRHU2T09mTWItOTJXLVQxUHB5eDBLY01hd3o2and3a2x2MkxXN0p1QkhMOXVoYw?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1617337331555-d5ce4bdf39dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bWVuJTIwZGVwb3J0aXZvJTIwYmFyY2Vsb25hJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjAyMTQxNHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 17:42:11 GMT"
-      },
-      {
-        "title": "LaLiga EA Sports 2026-2027: calendario, horario y partidos de la Jornada 14",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbm1qNUZnd3o4UlMxbHFaeHk0bml6NjJLbktGNkFhYk1HQTRkdWItZWh4ejhYa1JVM24wVkpVVkM1VE00VGV0SmVYcGVOTlpXLXNGNWExUU9JVXlqd05OVFlmWWduSDA4Z0xqV2dudF9LVHZYaVZXUGluVlZxZDlUX2dkTGp4ZW5fNUIzRVI5cmxOd2Q4RUhobDVFVGJXV3dKN1pKTTdUODFtNUtxSEstR19LS0xieE9OdUZQUU4xN2ZsNGJOS1pqVDdNTl9EZnpOT2NZUXdBY9IB3AFBVV95cUxNZkVJdDAzQTBPM2hvUTZHemVORGczM3F5S0NrbUhHZGh0NlVTT3Y5azlQMzk5RTBzNnhzblBiZ1p2bExqeDFqUWRCa3YzMjdSb0xZUl9jbE1GTF9qc2RWcEdaTmRhbUNmd1Ezb0Q1V1dObzNJRXRNbFFwdnU1dVBTNk9jWUVqVjVIVExkbnJ6bVBDUWpYUWtoVmlqV29fNXNEcUVFYjlYZzdIU1NiM0N3SXFjT1JSdUpsVTYzSmFEN0Y3c3RzWlF6WVoydmNPRmItNThtN0RrVXpOVENt?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxsYWxpZ2ElMjBzcG9ydHMlMjBjYWxlbmRhcmlvJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjAyMTQxNXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 06:30:00 GMT"
-      },
-      {
-        "title": "El Valencia de Javier Aguirre suma un punto vital ante Osasuna y se mantiene fuera de la zona del descenso",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFRRY01qdXMxMVktVWlpOFFjMlRMdjNHUVcyal83cjZ1bnl0d2tUQ291NDVMSXk1WEkwdEpPbHptNGNkYWRzd3c0dHhueGlBSDZDbWRZenp5Zmk3TTR4a2ZJeTQySXo5M0pXUUhyYklDQ3B5ZF9KMXdhYUVTS0NnZ3dDVGRzbXpDeVp1TG5YeS1ESDd2V09KcUEwMlVaWktta0hZTmp3QkNHMnplUHpNYmNUd1FzS0RW?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1617337331555-d5ce4bdf39dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHx2YWxlbmNpYSUyMGphdmllciUyMGFndWlycmUlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MDIxNDE2fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Sun, 29 Nov 2026 14:58:14 GMT"
-      },
-      {
-        "title": "Arsenal rescata un polémico empate ante el Manchester City",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUjk5TVFwTm1aQi01aFZwbHRDQ0hVeTh4bTBmRWx1ekVaeWNBU0dON0ZpUHBOODB1WkJfMllLXzYwMkxCVTEzSjB5MU1GVnk5end5d19KclZqR1BNU2M0eDVTYW1wckhsSWpnenhGVjVSNzhkTGpQM0hZUGxBRERwRERoc1ptRU9aZzA3Sjd6WkNRTXJZalhUVDRpb3N2VThhajdwbDNiZ0ZfSU9sbE5qQmVCcFlfUFQ5MVhRd0FHeVB1MHhHbHNtaDh5NS0ySWhTenNHcGVianpaTXM?oc=5",
-        "date": "29 nov 2026",
-        "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=480&q=70",
-        "_pub_raw": "Sun, 29 Nov 2026 18:50:13 GMT"
-      },
-      {
-        "title": "Arsenal vs M. City: estadísticas y datos en directo | Premier League 2026/2027",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3pTSkhVSFBqRlpqX0ZTM0dyNWRBWGxhWnFPeEVLUVB3Yy1odWZFeHdkTTFHaHluSXc5QzhmX1VMaFhta1RWZVo2VE5XT3Y2blhSRTNzMWFXbUJzSEs0c1hXTFNrOVV6RExGMnVLYjN5N29GYkNacFNINzBRcWsxU2R1b2xMcWRIWmlLOFpOZFhWcExaTVJjcDNId3VaeVgtZTYzRUd1MA?oc=5",
+        "title": "Selección Mexicana Sub-17 pone el ejemplo de cómo dominar a Argentina en Mundiales",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVE0YlltbEZVWHhKb3pwS0hjWDY1ekdURVB4bHptMTVGLXJOUXVpZEZvNUpFRGVTUUp5bktSYzhoek41QXFWd2xJazlSd0wyNXVHU1VHZkJoS0ZqR3o2Z1F2a3FpMHFEV0pnYlF2YUlxQWZ1cG10MHNRQlEtZV9WUlp1eWdtN0VVb2I2MlFRZWJWZDdkYmNWZUxCYVRqVHNzRkZpTnNHYV9GVlBER28tZA?oc=5",
         "date": "29 nov 2026",
         "image": "https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=480&q=70",
-        "_pub_raw": "Sun, 29 Nov 2026 17:45:19 GMT"
+        "_pub_raw": "Sun, 29 Nov 2026 21:54:58 GMT"
       }
     ]
   }
