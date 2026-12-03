@@ -1,146 +1,97 @@
 {
-  "updated": "02/12/2026 13:37 UTC",
+  "updated": "03/12/2026 17:54 UTC",
   "sports": {
     "bk": [
       {
-        "title": "NBA HOY y resultados del lunes: Milwaukee sorprende a San Antonio, Houston a Lakers y Boston a Dallas",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWxXYjVhaGZUZHQ3c0dhX3BqMGd1dWNkRDhOb0lqek44LTZOSU1oQTVJTjZ1cExtSW5Rc190RDRCVmJUZURBWXZWbFFSUTBNRy1nMnlncjdPU3A0eFZlSXZOODNfMHk3UzRHdVBiM1Vla2dDZzFISjVJRlh5bGYyOUl0c1QtMV9iVGxhTzJRZVJvRTdiODg3Uk1GY2JhNXVJbkVPNGU5SktsZUtuMlE2RE5GanJvN1NTdnduWXRvU2owbE9ZRWFpVng3UWtxVENNN3lfbThsaXZqQTTSAdsBQVVfeXFMTy1sV2I1YWhmVGR0N3NHYV9wajBndXVjZEQ4Tm9JanpOOC02TklNaEE1SU42dXBMbUluUXNfdEQ0QlZiVGVEQVl2VmxRUlEwTUctZzJ5Z3I3T1NwNHhWZUl2TjgzXzB5N1M0R3VQYjNVZWtnQ2cxSEo1SUZYeWxmMjlJdHNULTFfYlRsYU8yUWVSb0U3Yjg4N1JNRmNiYTV1SW5FTzRlOUpLbGVLbjJRNkRORmpybzdTU3Z3bll0b1NqMGxPWUVhaVZ4N1FrcVRDTTd5X204bGl2akE0?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1584582812876-db5756d5a772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxyZXN1bHRhZG9zJTIwbHVuZXMlMjBtaWx3YXVrZWUlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYxMzY3MzV8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 10:46:41 GMT"
+        "title": "NBA hoy, resultados y tabla de posiciones. Doncic firma un triple-doble de 45 puntos y los Knicks sufren su cuarta derrota seguida",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTjZMYW5Ya3pCS1o2bWRWR19IMWRXWXJQOGVmR1YyZ0g0MDNmZ2dnWlpHbVRINnNacDZVSTY1Q00wQkY1MlNfbVdSaWZpRDVOaHlVVlZyQkZtSHhTNjJyOTVwcUdqTWNNc09qOU1zdzVIOUpMN3dxcU9jUlRrM1hoQk5jeDBVbE9JYnpiNnEtZ2FFTXN0OHVFMWZyZWVVRFZUSHlycjFPdzFFemlrdFpjcmVKZVFjZ3hZR1dWREV3dEpLWXZHUVFOWmFhVHBPTFRLakowRjlCbG1zd01DMFY5MGs1ZTNhSkpYeXR2Q1NCajRSZXdSa09HMHFLUFgwWFN4NVHSAYICQVVfeXFMUE42TGFuWGt6QktaNm1kVkdfSDFkV1lyUDhlZkdWMmdINDAzZmdnZ1paR21USDZzWnA2VUk2NUNNMEJGNTJTX21XUmlmaUQ1Tmh5VVZWckJGbUh4UzYycjk1cHFHak1jTXNPajlNc3c1SDlKTDd3cXFPY1JUazNYaEJOY3gwVWxPSWJ6YjZxLWdhRU1zdDh1RTFmcmVlVURWVEh5cnIxT3cxRXppa3RaY3JlSmVRY2d4WUdXVkRFd3RKS1l2R1FRTlphYVRwT0xUS2pKMEY5Qmxtc3dNQzBWOTBrNWUzYUpKWHl0dkNTQmo0UmV3UmtPRzBxS1BYMFhTeDVR?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1516802273409-68526ee1bdd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxyZXN1bHRhZG9zJTIwdGFibGElMjBwb3NpY2lvbmVzJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MzIwNDY5fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 12:10:14 GMT"
       },
       {
-        "title": "Adam Silver, comisionado de la NBA, está “abierto” a acortar la duración de los partidos de la NBA",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMjdkLWd2NDMtVThDaHVEYnF1WTRsNzBFWk5NY2RiSjhRTWlPSUJ4a0RhYTl6bFNuUnJMTTZNQmM5WmdScFplakhYTWJDSjNiN2RRWktBVzF2X0dLcVd0Wkc2SlBZeVpZdGtLRF9uVEdYQWRDOVE1U09nYzZ5RmJtb09ZSFFDWGJva3JvVTkzMVEwTTNuZ2tpdU15VW5aQkZVVTBjN2Y4VlBDU2RYT1JPVjA5M0lKX1ZRWlo2blJNUjdzUDl5X0plbklyZy1ncjJldkHSAd8BQVVfeXFMTnpraXhsWVB0T3pXRGxneTFJMmpxQXE5bFRidU02LXoxWmx5aTFDbEt0TFNzUU5UYkFNMU41LTBRYW5VN3ZzX3N4RkhBd3Jtd0tfZDBiaWRFWjdBOWVFZmhTN2cxak4ybl9kb3ZyZEtEdWk2RDZDUkctTlVhLVJ0Y3JXWG1YRktGRXBOcG9qY2xEV2VRRU5JMWE2dGxoTEJ0dVFXa3pRT1F1b19kbFRFVnBFVV9CNzF1M0FXZ21MUWgxeHlEalJnUExGZkxYd1lPMzl0cDFkamIyeVdvS0o3VQ?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1752166671715-f444038364fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxhZGFtJTIwc2lsdmVyJTIwY29taXNpb25hZG8lMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYyMTg2NDR8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 06:05:02 GMT"
-      },
-      {
-        "title": "Raps' Rajakovic rages against 'unacceptable' officiating after loss",
-        "url": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable",
+        "title": "NBA hoy, resultados y tabla de posiciones. Siakam anota 38 puntos, Chicago remonta ante Nueva York y Utah sorprende a Golden State",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS0piTVZSSzhxZm4zVXZOLThPN3Zmd0Nwb3M2U01qN0EyLXdiWnlpdTZ3UWNSX1E5Smx4cW1wR3phcXhidllGc2hBeUJESXIwenl3LUFwZVVEaU9fQ1hsQWlqMDh5WVFsVkVhajBKN3pwLUlzY0Vpd0hiallhTWw4SkJweC1yRV9xbnJoZ05QZElPa0ZPMEtwUmpaeUh3MGNidUwtZWJ3dUI5UjREMU9laW1SUjhtbHU0dGczZkZLVGZjbGJmZkhwU3diaFpxRGJtQjlMOFV5dmpraHRRaVFaNng2Z1otRTVONXZKVF9XSlpSbFIxWC1EaHJXeWZON2lr0gGAAkFVX3lxTFBLSmJNVlJLOHFmbjNVdk4tOE83dmZ3Q3BvczZTTWo3QTItd2JaeWl1NndRY1JfUTlKbHhxbXBHemFxeGJ2WUZzaEF5QkRJcjB6eXctQXBlVURpT19DWGxBaWowOHlZUWxWRWFqMEo3enAtSXNjRWl3SGJqWWFNbDhKQnB4LXJFX3FucmhnTlBkSU9rRk8wS3BSalp5SHcwY2J1TC1lYnd1QjlSNEQxT2VpbVJSOG1sdTR0ZzNmRktUZmNsYmZmSHBTd2JoWnFEYm1COUw4VXl2amtodFFpUVo2eDZnWi1FNU41dkpUX1dKWlJsUjFYLURocld5Zk43aWs?oc=5",
         "date": "2 dic 2026",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754350_1024x576_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
+        "image": "https://images.unsplash.com/photo-1516802273409-68526ee1bdd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxyZXN1bHRhZG9zJTIwdGFibGElMjBwb3NpY2lvbmVzJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MzIwNDY5fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 18:07:08 GMT"
       },
       {
-        "title": "LeBron keys 76ers' latest clutch",
-        "url": "https://www.espn.com/nba/story/_/id/50660787/76ers-improve-13-0-clutch-latest-double-digit-comeback-vs-grizzlies",
+        "title": "El extraño caso de Zion Williamson",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblNSLVh0S1dYX1NpWW5YMGtlTlRKZzJzcThwUG1vTzhnc2Fzc082Zzg5RWZBalZzU0p3VDBKclJWeTNmc25OSmNJZlVRS2pydWhZNEgwLVJTRGp3bzNnVkZHd0NVXy1YWTNDX0lHSTVlci1aUmZHTWJrOTVjNDNFSkFKN1o1MDUxdVJDakhyYnBVYllIOFFYNXo0ZjhJdkJLaGdHaDIxdmprX1I2ZVhNYkl3NVV6QQ?oc=5",
         "date": "2 dic 2026",
-        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754353_1296x729_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
+        "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxleHRyYSVDMyVCMW8lMjBjYXNvJTIwemlvbiUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjMyMDQ3MXww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 17:52:00 GMT"
       },
       {
-        "title": "Pacers get emotional lift with return of Haliburton, who plays 1st half in win",
-        "url": "https://www.espn.com/nba/story/_/id/50659339/tyrese-haliburton-returns-pacers-win-vs-cavs",
+        "title": "Sixers: Embiid, Brown y LeBron no juegan contra Nuggets",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3BuV3AtVHl2T0ppamVnR2psWGJjSzlHeFFmME5uQ3ZfMmZ6QW01ZGxYRUcxZFR1WUNaZXR6OFRKdlJsYmZTVUZhSDFhaXFGSHRFcmJmSllrR3FzU3lJWXg4TUFvQjg5Uk9QSF9tTHo4Y1JZZXpMc3JFWjVQUVNiSFN3WVFmMEpEYVk4RzRHRzZTdXJGaGpERWlqcEJjczJhekdNNE9R?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 00:17:00 GMT"
+      },
+      {
+        "title": "NBA Power Rankings: Cuál es la gran debilidad de cada equipo",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDN6c0c4cEszd0Y4V2FJYTZBYjBtRlpXempoY05ZdlB4U2RIcm9KNHRQZDA3a1NfNTJkc1FxSW1ZZFBNeTA0SWNYMGJaRnNNOHFCYzV5ckItX3licDdTV1hJeVhjUnRqTG12UXduMXQ2VngzclQtNTkwQXUxVi1tcjhkX3pkRWFnSGR2QUU1anNDazcxQVc0VEN3X19wY0pBWUtpNm9JSy0?oc=5",
         "date": "2 dic 2026",
-        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754317_1296x729_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
+        "image": "https://images.unsplash.com/photo-1516802273409-68526ee1bdd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxwb3dlciUyMHJhbmtpbmdzJTIwY3UlQzMlQTFsJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MzIwNDczfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 14:30:00 GMT"
       },
       {
-        "title": "Bulls continue turnaround vs. Knicks: 'It took us some time, but we got it'",
-        "url": "https://www.espn.com/nba/story/_/id/50661102/bulls-continue-turnaround-double-digit-comeback-win-vs-knicks",
-        "date": "2 dic 2026",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754356_1296x729_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
+        "title": "NBA: Todos los traspasos y acuerdos de la temporada 2026-27",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTW9yMVJmdWZkYU9mUmFwbkxMeW9GVFFSQUswN2dkWHhaNmxFcXluSkVkdTJBbEJFTFIwd011VXQ3Tl9vaExHZzZiY2FCX0tLS0FvRy1ZSU9XSV9CNFJ1dm1OTVFXVkhwRGhibnBjblhjVWI0RGxfZkVSNDdDbmNPdnBkSEs2ekZKTE1GNWFFRzYxVmVfQUJzVHFlOFpfV19PUEE?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1518989229647-6377f907a0b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHx0b2RvcyUyMHRyYXNwYXNvcyUyMGFjdWVyZG9zJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MzIwNDc1fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 14:34:00 GMT"
       },
       {
-        "title": "Lakers' Doncic believes his red",
-        "url": "https://www.espn.com/nba/story/_/id/50655112/lakers-doncic-believes-torrid-start-very-sustainable",
-        "date": "2 dic 2026",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1103%2Fr1740559_1296x729_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
+        "title": "Kings: LaVine (rodilla) será baja al menos dos semanas más",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV19HUWlzODFXaVFfWU42UmJ1M2IzWFV0RExYYXFRYjZhTkVJN3ZvRDdxajRkeDVycmZaT3JrbUk0T0dYSGtjb3lLRU5NY1EwcTlMWkFnUVE4UHZMb1Ezcm5HZW5GRURXenZUbzdnUEZncnA4VXYzWXV2TzZqR2FfaFVSOXVDREVjV2hWRGtLZi1VQmFBTnYzaUpVaEhoM05iLUE4UGJWb1l6M2JSRUxJ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 13:55:00 GMT"
       },
       {
-        "title": "Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic",
-        "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic",
-        "date": "2 dic 2026",
-        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0117%2Fr1278528_1296x729_16%2D9.jpg",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
-      },
-      {
-        "title": "Mavericks reverse plans, will build new arena in downtown Dallas",
-        "url": "https://www.espn.com/nba/story/_/id/50659018/mavericks-reverse-plans-build-new-arena-downtown-dallas",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1769006319043-133b3a6a0a20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxtYXZlcmlja3MlMjByZXZlcnNlJTIwcGxhbnMlMjBiYXNrZXRiYWxsJTIwTkJBfGVufDF8MHx8fDE3OTYyMTg2NDd8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
-      },
-      {
-        "title": "🏆 Cup bracket: The field is set for the Knockout Rounds",
-        "url": "https://www.espn.com/nba/in-season-tournament/bracket",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1649281968982-f3c41137246b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxicmFja2V0JTIwZmllbGQlMjBrbm9ja291dCUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjIxODY0N3ww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 2 Dec 2026 02:01:59 EST"
-      },
-      {
-        "title": "Mar. 12/1 - NBA Today (1/12/26) - Stream en vivo",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHRMejRFbWdRNEU5cTdzdXRROGNEU29BWm1DV3REQWE1OGo0SWhyWkJCU2NVdXFITnlOeHc5Tnc1Y1BJSXJBVW9BU0Qyb0xNOHc5STBFLUNEWXdIMkdCUHo1UmNaelpBSjJlX0JJWUpnb3I1X3VBQUhZZTBROE5CM2JkcjFmemJXclhxaA?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=480&q=70",
-        "_pub_raw": "Tue, 01 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Houston alcanzó la cima del Oeste y Haliburton volvió con un triunfo",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUZKUlNXYWszOFZBM1I0eUF0ekNkOXpjdUZSdkJpQ2l0ZElDdFFURnVhVTdEZmJkTWRxcmVBTm10RTNVZGhVR3E1S2VuRFQtb1BVNlg1S1FYSkF4VUVhTXViMGY1SC12Wnl6Y1BrWG4yNEdmMGlPZjY0cHMzVXV4bF9XaFo3S2xlcTl5RDhJUzdKemNXUUczMEt5TUFhN0lfVjU2dEpxYkk0TlZZa0Ew?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 10:51:00 GMT"
-      },
-      {
-        "title": "Tyrese Haliburton regresa y anota 12 puntos en 15 minutos",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHB4TzJSQVQ3cE8zbjRxXzBETUNId0RWMHMwU2oyM245Z0N3bFJqY1JmcTR6emVvejJJa1hQb3BrT2JMZUgyXzM0dFRFbVpHdkM4RzlmVlBKd1U5akdwQTNPcGdpQnVuUzJYdFdhOVpKLW5PMmlJWV9OOVNUSDNxeXVyd1QxejU4UlpMX256VWJjNzlHbjM5aXg1dnE?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1654000670541-ddbc1c8362f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHx0eXJlc2UlMjBoYWxpYnVydG9uJTIwcmVncmVzYSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjIxODY0OHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 03:25:00 GMT"
-      },
-      {
-        "title": "Mavericks cambian de planes: construirán una nueva arena en el centro de Dallas",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkxmelhPM0ZneUdrVHYydG10Wm94d2djcDFCM0czc19PVnB1S2ZzNEF6NGd6V1AzNVFOS09SSzBhNGN6REVBRTR6SmwxaFlaOEswR3BvNERuRkdxTnpweTMydU90TjlELUdnb0IxOUR1NTlrZEFKTXctNWNqa0xaNWRlQVBNM1VSQVM3SWtDaW41cmdnbUt4dHZTRWxCbl9HSHlkXw?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1769006319043-133b3a6a0a20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxtYXZlcmlja3MlMjBjYW1iaWFuJTIwcGxhbmVzJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MjE4NjQ5fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 02:42:00 GMT"
-      },
-      {
-        "title": "Luka Doncic cree que su espectacular inicio de temporada es sostenible",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORERESlpDTWJZcHFQdHQ4SXM4V0lhM2o5NVhqblhRMjNkTklEc21naGtkY2hUX3VzUmlVVk5LMlRmVmJHQU1fbzVON0pBWDhZREpWbXN1emM1cWdBY0lpSEFVa2hsb3MyMG91OE9ZWDNHX0xMNUZNMnRzSjZRdW9xRlprVTJ1OFhkSzBVZkxFX1F6T3RxOXl3X3FkWjV1TklqWGhCZg?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1631127176921-500327063944?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxsdWthJTIwZG9uY2ljJTIwY3JlZSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjIxODY1MHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 21:26:00 GMT"
-      },
-      {
-        "title": "Redick contactará a la liga sobre el arbitraje de Doncic",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazRyNC1MaF84T3JrQ1Z1ZXlXWWtibHR0RDBubXJoNnI1YVlUNDY5Q0ZaV0pDaExWRHZsazBVWGhYQnN4UXlfQTRMeUJ5eVdrRTZpOW9DdU5SQmJtNDhkZ2c0TnN4Q2l5dEJsOGZFN0ZhVHJsdC02TmU3RGJfOVdQQTEySEtpS3lBTmIxUmotZUR2aTRqZ3JaRHhsWnV2U3lj?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxyZWRpY2slMjBjb250YWN0YXIlQzMlQTElMjBsaWdhJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MTM2NzM4fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 13:26:00 GMT"
-      },
-      {
-        "title": "Boston Celtics vs Charlotte Hornets Diciembre 2026 — NBA",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJNVlpNdVVKQlBkQnBrTlJNYkFYTk45WlBxb1UyWEZGRlp3R2RTcEQ3OEVyU1p6RWlrSzh6N2RjalBGVlRUR3k5VVlZTDVVUjZQR0w5SDJKVmljM1N1MXE1QUFmdzhzT2E4WXFuamNyeXE3WllaeC1hcGlrd3MzRFdUZWgwZ01NeEd1ZUkyZE00UjU2emttZnJEZnNiSVItRXc?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1599490911060-9677800ae729?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxib3N0b24lMjBjZWx0aWNzJTIwY2hhcmxvdHRlJTIwYmFza2V0YmFsbCUyME5CQXxlbnwxfDB8fHwxNzk2MjE4NjUwfDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 06:08:16 GMT"
-      },
-      {
-        "title": "León ya tiene comprador, pero falta un paso para cambiar de dueño, ¿quién se quedará con los Esmeraldas?",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLS1XMkhWSmVfeGJjLWhQWTdVc2JRcGwwUW83b0hlS3djTlpfT0FjXzVoMmRWOVBhWTN6WXNDa25TbElhYmh1dEgwWVowd2dUeFhBZzBqdzlrMXhYbzFaY19ZSjBITURRal94Nm1ZRkh2VDhCdmh1MEFDRmgzaGdDczJTTmNDLUpVRGd1SFYtRWZFckxRQ3RXRDFrRW9WSDVWZ0NJeTZLZlJmSW5uaDd2eU0wN2ZLbGZmcjZ0YkQyek5CZ1h2LUlYbXFXZmVKSE5YWXliYVJQZHZOQ3VpcURjZTJ5Ri1jVm9jNjFj?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?w=480&q=70",
-        "_pub_raw": "Tue, 01 Dec 2026 05:17:00 GMT"
-      },
-      {
-        "title": "Partidos de hoy 1 de diciembre de 2026",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVpPb1FwZDgtWTN0VDI5TWR5WnkxZlVUOWg5aGlMTTR0aDhGVEQ3YUFocHotUHhuVThQcko5ZVNfZktXNTBWMk85dlNteHA4enA1X01vMnlBWmJiRExNV2tGd0pJX19SRDdaRGN3eXhWNTZaREQ3c05KU1hHNlJ4QnJVV2JVWEJZaDVzZ0ZqcVR2bGFXZ1Ftdw?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwYXJ0aWRvcyUyMGRpY2llbWJyZSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjEzNjc0Nnww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 06:37:00 GMT"
-      },
-      {
-        "title": "MLB entra en un nuevo conflicto laboral: ¿qué significa el cierre patronal y cómo podría afectar la temporada 2027?",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSE12WWJ4a0VULXJxaklFZGpNcTNxU0hOaWpsSE5UYUNQREF5SUtMc3h3Y0tYYXhLMFo0NHFLZ0d4YmtITlU0T1JXaWlJYm1ISmoza1RxNFM0YmdEN0ZEYVZEMnh1dEphZXlvOGk1VTJSYlVYVU5Zdm96RkhaRWVjMGJ6Zk1ocGRIY3RnNTVSOEdUWHFESE8tNmNXN3ZDYUxkSjlEXzh6RDh1ODhDWVZSbmVhRlA1aHRDWnA1TWFLWG5ZdGJCOE5UeUpMRUUtZlFjeUw1MC1MVEQ4eElUbGxoVVJiV2ZMdUNvdmxMaTIwQWU0eC1vRHlKSHJhRQ?oc=5",
+        "title": "Pistons: Jalen Duren (tobillo) estará de baja otra semana",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXVCdEUtWHI3Z2czb3RfT1JxX2hRUzAwS01VR3dLbjhKYmNKY0g4NE1FQ2M0bEdOMko4U2M3R2FhdUpQcVdKdUtjTnhTaHU0UDN0WVQtdnVVSVFtTE5SclJLdmQ4bjdxeG13Q1NiQnQ2MWhBb1FTSHhYVzNMVnJ4SVFneG11YjQ2NjR5elM4V1BWNnhwQ2VZUTRaM1dJdXc4a1JFT1FHcEJoN1VqZ21Ybg?oc=5",
         "date": "2 dic 2026",
         "image": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 01:50:00 GMT"
+        "_pub_raw": "Wed, 02 Dec 2026 20:52:00 GMT"
+      },
+      {
+        "title": "Luka Doncic hace historia con triple-doble de 45 puntos",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnV6NVVtVTZkQmFQbUZzNGItUXN0X0J4MGJEbW1rQlBLU2NPVDBtbU5hRlU3QWJGTTdycmRIYmUwRWc3MjVjNnNxNjFhcDhNRzUzSkRqcHJOeDNWbndqcks3eFhObnF5Mm9QUG02eUdVNXRHV2tqZUstUjRUNkI2OUZTcmdYN0d2RTZUamFhWUg5ME9hWTJ5RjhyaVZRSzF5QV8tWjBmRHFpZjZCVFp4cktybw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1760784774723-f2089d7bbb06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxsdWthJTIwZG9uY2ljJTIwaGFjZSUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjMyMDQ3OHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 13:28:00 GMT"
+      },
+      {
+        "title": "Doncic brilló con un triple-doble y Wembanyama tuvo otro día en la oficina",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmdsMEYydlE0VldVOHQxNkI5LTVPTTNYLXZCd1dLM0ExVEdVbzdRZkMwM3ZqUk5uWnN3SjFZUnRWX3JUMF9yU0JHaU1ZWEVqUTVITE5Ea0EtcF9UeUtOWmJDd0M3eGVCWlBSeGQ1T04wSWlISFE3c0dvNmNTTFd2STB5LTAydUdBQ2Uta0xwaUF1X3ZtRzNMY3lEcUoyOUVTMWtJTkt5V2tlV2Z3RUE?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 10:55:00 GMT"
+      },
+      {
+        "title": "Miami Heat vs Washington Wizards Diciembre 2026 — NBA",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVZfQktRbXpSamZHQ1ZpdndVekczVHRtMG9UbGVZQVNYM1RqVFRzOGpZYVBSQms0cHBKRVU4NjUxa1pqalhHWUNmcWVFWFFVX1dRdWZVRUk4ZnBhVHUtY2dIU3lsZlNlQ3VRaGd1YkZrYWFsVGpsT0pCcGduWVllODBOUWxycmUxN0xDUDM2alN4LTA1bEJRdjBuY0JwZw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 06:04:37 GMT"
+      },
+      {
+        "title": "¿Quién es Avenue Capital Group, el nuevo dueño mayoritario de León?",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlMxWEF0WU1kUG82YzBpZnMzSVNhWFVHNlZpQXBZVno3cUg3SlY1N2tWa3NSOFJkRjh0T2dFdXBMd2dkd1N1aDBRQTUxQ2lSQXlGOWQ0Y2Q1UmZXc1c3UEFtOFMwc0Y5aml2UXEwY2FBUlNCRlp3ZjFmSkZUZUJITDJVREg3VGtldFJ2R0VONUFZLUlYQmNEQjVjdXVZQXZWOHlMVVh0bWVQYi0tVFlZRk1NMGY4V2xsdlRJ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1518407613690-d9fc990e795f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxxdWklQzMlQTluJTIwYXZlbnVlJTIwY2FwaXRhbCUyMGJhc2tldGJhbGwlMjBOQkF8ZW58MXwwfHx8MTc5NjMyMDQ4Mnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 06:08:00 GMT"
+      },
+      {
+        "title": "León ya tiene nuevo dueño, pero Grupo Pachuca se queda con un porcentaje; les desvelamos el cargo de Jesús Martínez Murguía",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZXVWbWJFN0ZDQmtsOEJsUHBGRWhHWkZULWZNVWVNalJXQkdDS3VLWXpKbGRkTTJNY0ZqUnB5YkVwRExfemVDdk1KVlpLcGFndzVKMmItbVFZcW56M3g5VTgzWHFHNDFHbHBkMjNhLV9uTDltXzVEaU1YRE1QR1d6dzBNaWM3WHhWaXRUYUJiZ096THFmVno5UVU0MVV3dFVwS2JKblh0ZENGVmFwUk92amUwUTE5OFFMRmUxbEJfOTRzZlV4Q2N6cklkV1ZUMVlZOXdmdkN2VXNtWHRob1JLc0pGY2dOY1praEdsejlaN0JFa09Veld6ZVBSN1pWaGJydlNfTmRvWQ?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=480&q=70",
+        "_pub_raw": "Wed, 02 Dec 2026 04:40:00 GMT"
       }
     ],
     "pd": [
@@ -148,185 +99,227 @@
         "title": "Mexico Major Premier Padel: crónica y resultados",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uLWVGbTdDaWRNNzlzZFVBN3d6d1NDRVdDZ0s0Smk5STVLTEFuTWpDbm5BT1B1OUtZMHpNeVdaRFNIU1llMnVhV3BJejFSLXd6eUhtZGVLMzdscWlycDM4SDd2Sm1EamRyLUozb1dSMWR2Zw?oc=5",
         "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1746419557286-8027c1428b4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxtZXhpY28lMjBtYWpvciUyMHByZW1pZXIlMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYyMTg2NTh8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1600252036362-d0598e0016be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxtZXhpY28lMjBtYWpvciUyMHByZW1pZXIlMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYzMjA0OTJ8MA&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Wed, 02 Dec 2026 09:07:59 GMT"
       },
       {
-        "title": "El Master Final de Premier Padel ya conoce a sus protagonistas",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdll0WGxPcmZNczJONzRSVGNxNV9XOE5veVc1Q0J1bFVielFDcEpGVjR6ekFwZ3N5dkhqRHV0bThrRnlBNjFlTzNUQXNnSTZQZ1FHYldXY1Btb1c2Y0ltRXhVYW53T29IUmVzVVJMd2FRdWpuTjBYaFdOTEV6bGN0aHVvQldZY2ZQd29yYmN3TQ?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1657704358775-ed705c7388d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxtYXN0ZXIlMjBmaW5hbCUyMHByZW1pZXIlMjBwYWRlbCUyMHRlbm5pcyUyMHNwb3J0fGVufDF8MHx8fDE3OTYyMTg2NjB8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 14:59:31 GMT"
+        "title": "Necochea reúne a los mejores jugadores de padel de Argentina y reparte $3 millones",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHpkRGVTcVhZNzBCOElzeVBtTnNjY2FWVHlVZ1RYandJUWY4Z1g5THRuUnZDcUVvNnE5S0dfallMQlk1eTFqNHBrRzRRTHFjOUwzVTB3NkdHMkxLenR4MGo0VHNsaEV6QXZxOFJVUEEtS0ZPdm4yQTNJS2VfNzJmTXU1UGcydXFPeDk3RVc0ZVQyc0tPNHloYTVocElfSTZoSjVib1VUR1A?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=480&q=70",
+        "_pub_raw": "Wed, 02 Dec 2026 19:39:42 GMT"
       },
       {
-        "title": "Paulo Gutiérrez ganó bronce con México en pádel juvenil en Cancún",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FTkMtcEJLVXRITjlsMHNhT3Fkalh4Q25JTU40WmJoUFhCVDNQWVJMYkt6MHpuRGloR1laU2hmRjBRVHp0SFJfemRwb3pBS3ZOdHM0SnFfQ3VYcTFTdGh1SG5HeXdCOXhwdnFRcVpHTXlPdU1XUHVxRTRR?oc=5",
+        "title": "Los cuadros Triay-Salazar debutan contra Ortega-Araujo. Coello-Tapia se enfrentan a Di Nenno y Navarro",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3NSbmdIalJFV0U0WWJzdFZpZDBmVl94NjZEUENEUnFyWVBKQ0M2YmRNMmFzQ3QzZkZKMURFbk0tTUpPMlgySjJjSGxOMVdwSldmNnljdVgyMUVIY2NWd25CalFENHk2RUxVR2RveUNqU3Y4QWNJRkpRMk5VRng5SXMxcU56d1A3Y3F0a1lORXV5UXM4STJqd2V5aG84THRhalJMejZwWDJqeS1xOV9Hb2JYa2xQOEs1WkpvWmhlc2tpRHlLaDM0NnFNTFJGaDdDM1JfNg?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 15:37:57 GMT"
+      },
+      {
+        "title": "Coello-Tapia debutarán ante Navarro-Di Nenno en Barcelona, escenario del adiós de Salazar",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWi1iUzlNREhVQ2NZMkt6ODZDdHNudXpuY1N2U1BjNV9yTnVtamNMNUlFMVpibGlLTm1KdmpxWWNlNy1fQlJRZTJadnJYcWJtTzZva1oyMWo0S1Z4ZldwZjBoR0Q5T1N6NVJUSjVfSVpGZE9EVWhHck5FdWZkTlNhaTRKbkZZNURCZ2QzZl9KLXFUV2V4Nkx3ZFRTVHlmczZGOV9Kb3VzeUY1ZGQ4dTEw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1715333155413-45f4aafe57b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxjb2VsbG8lMjB0YXBpYSUyMGRlYnV0YXIlQzMlQTFuJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MzIwNDk1fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 16:21:31 GMT"
+      },
+      {
+        "title": "'The Glass House', el primer espacio para quedar a ver pádel en directo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUZWRTB3a21zdWlJeFdKQ1VpU1JFRkhaZDExcEdDQWZ2NDlhRVBUWVdTb0lTQlJseW1aRFBrRi1rLUhzQTYtMDYwTDNsSVR4VDhCUFJ0MlF6S21PeGpNM0dUVFVYeVNSZVBUcmRTZmVyc29HVnhrbHB1eVhGNHFlTk5vTmZPN0ZfWFhUbWpZbzhHSHg3aFHSAZYBQVVfeXFMT3dzOGdVZmF3WWJkWHlCTk54TWFQcUlCNkZEemNyellIMElhOUFFVW45d09Sa0tOQkRxWldlSzM2MWNyTVM2OWRMV2RFTmNYYjVwNFIyMTBCNEF0S1JhdVdfaW9oUnVNbU4wUWlRMUNFRjJjelFCSGFFeTB1NUZQazluek9xdWN3Qlc0bEUyWGVNRDZGUHl3?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 17:16:36 GMT"
+      },
+      {
+        "title": "OPPO Watch 5: el pádel entra en una nueva dimensión con su modo de entrenamiento avanzado",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXVRbjBIeS02VUZiOWdZSWxSZFNDczhBa0t6NElvaTNpR001SmprV2lTQ2JxLVVsdTVuTDV5THdfSFo0Ujg2cm5VaGY2dEFLd3R1cXh3T3pFWHdvTnNldVRWQ1ZFeVRmbF9QM3puWTAtX1Y1RjBvNGI2bDgzaVNTcmw5MjdmckpzeFVCMzlMNktFVmRPTUppQnBKR056QzZpSDNGZHFVRGl6YTjSAasBQVVfeXFMT0ZjLXB0UFVJazNXczh3X3M0Wk1kLVBHTnJEUEZfNEF4RTRpNlN2QzhfOE94OUwxTWR5c0llbm9pNk9aamNrRUowOG9SR0ZqZFBaUFJsRW9DWXh4VkI1eXJfV2p5TmUwR1RfRlIyY3FHQ1RsNzRUdzc1c2VCY3BIVWkzRHJYRDdXaUJJZG9TRFJUSS1Kc25Rd1dnaGZxS3V0MWZhVTJvSGlkOUM4?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1643681154051-c43090a0fadb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxvcHBvJTIwd2F0Y2glMjBwJUMzJUExZGVsJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MzIwNDk4fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 17:13:09 GMT"
+      },
+      {
+        "title": "Ya está definido el camino hacia la corona de Barcelona: así quedan los cruces de las Finals de Premier Padel",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWNwWkszdjhxRGwxa2t0VTdiOGlSSVQ5Smo0YjJ0LVp6RGJTOV9mOXVHY2p5VXA2bjBFdXktdjBNMnpuUDdUQmRUcVVLc1pmX2hfZEpCaUE5UGdNRVl0ZlU2ZHJQMXBfNEV0c0RJRzRpbVVRaWNRZUZxbmlzXzdBellWSU9xT2pDdXJId0lxbUJnbkx1QmNIa1E0LUU1dHNCSXJwZ0M5OV80LURhcG5lN215Yml1d9IBtgFBVV95cUxPdzR6UHI4N0RvbjhwZHVxcHloYVZzdXl3cmozaGpweHFva3ktclN0N0llR0ZHLWI5aVRHUlJqeEJuYk9TWkEyaWVmYjBqcXRCLXhPajc5OUpXejZoUEVCLU5KM3VGc1FhT0x5WXh0ZHJSMTR5U3lCWGZ3enY3bnd2cGdHSWs0RFdncFA4VTU5Y0hSa3dIT2tuQ1Q0VXFBY0RKN2VzSnJwNFpFSlpMQkVwZWhDSERmZw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1657704358775-ed705c7388d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxlc3QlQzMlQTElMjBkZWZpbmlkbyUyMGNhbWlubyUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjMyMDQ5OXww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 12:37:43 GMT"
+      },
+      {
+        "title": "Así se gestó la vuelta y el 'Last Dance' de Salazar y Triay: \"No van a ir a pasearse\"",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1ZpSHZjVXRsQ0hTMzEwb2NiYU5TVEVvYWRpdTFjTDh3Mnd6WTRGd0drbEJGUEhzVFJ5QXAwVWZzcEMzVnlQTEF0anJ3RzVWYV9YY2NUN2syNi1zdVhUVlN5dk9BRE0zS2s2Y1RtM2M3ZFlad3p4aDZCVlhQUkFSdWlNdUw5Uy1jbUdWR2o5X2hpb2hxZlZQRTlR0gGaAUFVX3lxTE5BYl9ycTJUZUVrZVpLWHZWNUw4Zm84MFV6bklWR1hTYzAzXzJCNHA5TWpDVEk0amdIRGhHbWlDNFMzQVI3Q1IzM3FTOEhRN0hhSTR2b0hVNTZmbmZpbXdJeFpFNWRkQW9KZ3NpUGk2TWstb2JYRUNMaVNSREJjWk44RTdfYlY1ZWN4UTg1dzM5eTJZdWtaQktrc3c?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1709587824751-dd30420f5cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxnZXN0JUMzJUIzJTIwdnVlbHRhJTIwbGFzdCUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjMyMDUwMHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 05:40:53 GMT"
+      },
+      {
+        "title": "Ale Galán presenta AIM GREATER, su academia de pádel en BamVolea Ciudad de la Raqueta",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXFRa3ktR0V1Mk5pRUoybE45RU1BM0F2MXNaVS1DcF83N2V0NUdPT183V0s4RktfSWp5OWlWUlhzVnlsSmdLbDVaSmFhVGNpMllqRlJacThBWUk5UU1QWWZzVkJsVEZiaE5tVUJNSThhY3ZaMUVUTGhtckZTcDdVUnRiLTdDOWJreVdwMXMzNGxJYUlkZnRsdkhrMXljQVp5YURORWtaOGw4b3Q4WEtrd1Zja9IBswFBVV95cUxQMWN1MG1SWUJic1BTRnRUY1I3VEhrOTRfS0tYWWJOeEdNdlNxZWcxQnlVWXRGWFJvaXFEc2VkbUU0VlJtWjZfN0lscVVHcTA1X0plTUFwa3BWZUx1UzREVUlDcVZkdWEyN216QjhYVExtS2hoTEZQX0ZLUGZjaEJ0ZHZvR3BuY2VKQXZNajBXajZWTC1mcjVCU2kyQVJBa2NQVU1pemVUTFdxZHFKeEt4aEVPcw?oc=5",
         "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1672223304549-9e52be1232b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxwYXVsbyUyMGd1dGklQzMlQTlycmV6JTIwZ2FuJUMzJUIzJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MjE4NjYxfDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 06:44:38 GMT"
+        "image": "https://images.unsplash.com/photo-1767128890954-20ce481be8f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxnYWwlQzMlQTFuJTIwcHJlc2VudGElMjBncmVhdGVyJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MzIwNTAxfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 17:44:51 GMT"
+      },
+      {
+        "title": "Pablo Lima entrenará a Galán y Chingotto en 2027",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXJFRDZtT2RhTnUzUjQwTGl6UVY2NGxjcTNTUk14Mk4tTE1JOTRpeFBXQ0xRSUtBUFFJSWtidFVSVFNDU19waDJ1c3N0UUNRQW5ibkdwcnBvcVZMQ2RDNXNJbmx6VWZkeW8xeWx2Y0hNZUhxUEdKeWY3Ty1vOHowTFNEMjNOdFpnU014eW9B0gGOAUFVX3lxTE1pVHNhUHVBeG1rWnY0R1dYMDItV1Ntd0lsblNDaG5FcldxZlJGeGxLcjhFSXUzaWE0bG9PYXFKZTZpb0hnSlBKODZ4WHZ1aTcwcDVKUG9zNnlueHl6M0poeVFfQXREaFgtYm1FTkgyR2JkWU43dDBramZzSFp3Q1AyTzBfdlZKQ3BEUzJnTnc?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1715333148784-295eb7e7d748?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxwYWJsbyUyMGxpbWElMjBlbnRyZW5hciVDMyVBMSUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjMyMDUwMnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 16:29:09 GMT"
+      },
+      {
+        "title": "Bombazo: Alejandra Salazar vuelve con Gemma Triay para el último torneo de su carrera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHMzZ2tPdV9OREJhODl4RlE5NloxNzdkV09uYnJkdERYVDBfeVktVmpoWjMxcy1oOV9YaldCb2oyZ05OcU5ObHlJakFad001bTM3LTlYczZpejJFYVh0b0xOTElfMW9Dc0F2azVfN2R2TENNamxRUk9TUTRGY2NBR20zdkVvVUdrOGVXMmhxazlGSEVjZFFQVV92T3RTMEtkRUEwOU83cV96VFJkbEZz0gGvAUFVX3lxTE5JR3ptVWZDanN3a2xucWJQYlF6Q3d3amF1aHVkNTRxcEpiZVBUZmhkTjNiTnlvS2VEQTdNbUtqODFnVGh0WldEUk8za1doWFltaV9rU3pCWGwtY2ZGNFEwXzh1ekkzNWtXZFRxS0FSNHlPVWZNTHVTTkVOejROWWNlUW9JLTc2bHk4YVp4c1N4bHBLMkNVRk5YNnlMUlBnUlpPbS1JdS1Fa1BDWjd1NlU?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1657704358775-ed705c7388d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxib21iYXpvJTIwYWxlamFuZHJhJTIwc2FsYXphciUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjMyMDUwNHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 14:35:34 GMT"
       },
       {
         "title": "La pareja que rozó la mayor gesta del pádel: “No somos conscientes de lo que hemos conseguido”",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTE5iLWFrLVoyTmVVVnVWMWpzd1BZbTBHS2xXVTQwcnItak0xWnFoUHFZSzZmWVEzQV85S2k1LXROV21Ib0JjVkdyUFFrVnI4dF9mTjVMWnVmYUh1S2RlYkVLS3ZkSjFFaGRKUTdnaVBtd3Y1TmhILXFTTFNrSnc0Z19iTEdNSjU0YTc4V1NFb1dRTWlFV29vOXFDUy1JYUJWZjZnV9IBpAFBVV95cUxQS2pyOWRKcGxHbVZ3QVV0OUo3YU9FRlFSY1E0Q2pNNk85U21PdHJOQ3pISDk2dmZaTE5abkhUQllOdkRlQUs4RWpBWTctanpGd3hQM21WdDUtMDloTE12cDFjZVBYVmRwbGVqSkEyWkN0clMxVE9iYXg0aWxaQVo5b0NKTExMZkR5VnVVanE0YThwVnVBUHQ4ZWtpZlMxUTItdFQ1dQ?oc=5",
         "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1657704358775-ed705c7388d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwYXJlamElMjByb3olQzMlQjMlMjBtYXlvciUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjIxODY2Mnww&ixlib=rb-4.1.0&q=80&w=600",
+        "image": "https://images.unsplash.com/photo-1657704358775-ed705c7388d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwYXJlamElMjByb3olQzMlQjMlMjBtYXlvciUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjMyMDUwNXww&ixlib=rb-4.1.0&q=80&w=600",
         "_pub_raw": "Wed, 02 Dec 2026 12:19:35 GMT"
-      },
-      {
-        "title": "¿Dónde están ahora los haters de Gemma Triay?",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjJkOHJFT2hwNVZCeVo5aGUzOE02OFl2UWxoZlcxMklHSVNtQVhiQVBOaXhYbUhLT3FSUHM1VUlrUXBmQjJQdzBTZWFkZ1dTNnZ6UjNUOWVGNS1FQzVXQklGUVdZdXBXc0RnMW14OFJJWFlFV2pJVTJyTUhqV29ZM1930gGCAUFVX3lxTE9ySlJtVVl0cGs0NHhCb2NhaTJ6ZEtBd3dTMzZfUnNxb1pZQnNVZlBVWGhqSVlLT2gxTmMwdl9QRFBzbTBFUmtkcGJjbGI1N2o1djZGaTVSV2prUTM5NEI5TVluaDZ0dGdzVzlxWlkzajdXUkYxUHlQQnRrQXBfQThtU1E?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1646649851780-d9701b7c3c04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxkJUMzJUIzbmRlJTIwZXN0JUMzJUExbiUyMGFob3JhJTIwcGFkZWwlMjB0ZW5uaXMlMjBzcG9ydHxlbnwxfDB8fHwxNzk2MTM2NzU4fDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 09:01:34 GMT"
-      },
-      {
-        "title": "Tapia y Coello marcan otro hito histórico con el Golden Major",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0ZEei1LRnVRV2phMm5iclF5UU5Sak41SjJOV2k5Nngwd3VuUFlWMFpoRi04UXZaSElLM0Rjb0s5cWszMjdZWjgwSVRURjV3Q0hRYVAxRkJSR3BQRTkxUk5LRUxNNGNZTUFVS1Azd3dLa2xWRi1OTUJiTmREQ1pzZ0hJaTFxSHJkc005RnZSVFZmUEtIRUHSAZYBQVVfeXFMTVZrVWxUQnlvN094WFdfV09SMzVVckE1MU5wazg5bVZxRzU5WEVYU0Yyc0tfbXlkVnJKVWlLdllCbXNjWmVTd0I4dkh5ejRLNHctV3psZTJ4RzBBYXRnNFRvdnFmNHZSLXVxNnZTZUtNSEF2ejBQc0ZUSFFhbmlramo3eUJBRVAtRFdBQ2haU3R2dkZnLTJn?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1709587824751-dd30420f5cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHx0YXBpYSUyMGNvZWxsbyUyMG1hcmNhbiUyMHBhZGVsJTIwdGVubmlzJTIwc3BvcnR8ZW58MXwwfHx8MTc5NjEzNjc1OXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 05:42:27 GMT"
       }
     ],
     "fx": [
       {
-        "title": "Toluca vs. Cruz Azul: A qué hora y dónde ver el partido de Semifinales Ida de la Liga MX Apertura 2026",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN3BpVnV2MGdMLTAtZFdxM3hfaG81bUNmYkhfbnpiYnFuRmhGZWdOS05LNWtaRklScEFxQWZSVFRJT05nMUp2YllxUTRFbmZmOF9MV3NRVkV1cmxJUU5McDhOSmhUM0ZBWU9jaVZZXzlIVzhhMUdEVzc1emUwRU12bVN3TEJ5S25Ya24xTzBoSlJiUEk4RTNXLThYSHJMeG5HYkMxbmpsZ0FidjdodmpoUV9RSFR0aTJKWEoyUmVtdEE3ZWFoU1JuV2pnalNRMkk0TXc?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 13:03:18 GMT"
-      },
-      {
-        "title": "¿Cuándo empieza el Clausura 2027? Estas son las fechas claves del próximo torneo Liguilla de la Liga MX",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM204ZlM1bXlVV1Y4cjlVa0p5RnloakZERFRSTzJFY2lnOG9ZVXcwUkhFaGdlbE5BODNoQVJPZHN6cWhYNG5zVmQ4S19rT2RCQl9mZFB0MDk0XzVjNWFlazZDSHpkS19RY25tN3dnX1kzbElfcG15RU1OWTQwcXJWN2p4Z1cxYnpudVNLMmlVU3d0elFURWNwTVNNclZmdmlZMGQ3MWFUNXlON3otRHJwaGJMZ2JkeDJyYTJBZkYxZnFUUnM?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1537222961176-50d25fff78ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxjdSVDMyVBMW5kbyUyMGVtcGllemElMjBjbGF1c3VyYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYyMTg2NzJ8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 01:02:00 GMT"
-      },
-      {
-        "title": "Toluca vs Cruz Azul: Así Llegan a Semifinales de la Liga MX 2026",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmV5M3pid0pGQWhwQ2JLdF9Fck1Ud1Y5SUxPSmdKUDRIWVZjQTlMMjhMSkExc3FLYlgteDkxMzdLQVZxSC1CYUpYR2VoNmVVb1BaTlhwU1hFY0lfbDZBSVhqbGhqM2hMcUgweWtTVThRVzA3SGtycXhRdXBtU0I0WVgxcXB6WDVHcFZlbUczNFFEa21yWDJYZU9od2hoano3aEQ0ZzFOYkdiRXFZZ0ZQWXZPUjFUWEFiVzZXMWNR?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 03:19:37 GMT"
-      },
-      {
-        "title": "5 errores que comete Chivas y que le pueden costar el título en el Apertura 2026",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2MzSUpVeXM3NGZVQ1hFbFJORGR2NmZsdFE0Q3A2ZGswd0lPaGxhdC1kMzE4N3J0UzRBdWd4VkV5aEdIMDFrTEk3QkVMbU9FeWJqTXYxazAzV1hUQkNYbTFZSGVQN19xdU1Ra2h4M3RMMWQxMDY4ZjlmTkx1YVVLVDZ4SUwtMU1RZzd2UlVZQVRoLThUNzRBNkMwRXY2VzBfNWNfRkpQb1B3Zw?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 07:23:12 GMT"
-      },
-      {
-        "title": "Liga MX define fechas para el inicio y final del Torneo Clausura 2027",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWVza2NxMjI0cjhQOThLNGJJU1ZrdjhBeVdqellQQVF0aGZJV1hLUnBCZnVmZTNSWEU3ODdPaFZyZHAxOExNNDlFRVFURlNVazNaSFJEUEZrWjB3ZklRb2ZHUzE2SDNzdHRJLWdZQ0wtQnZqTEp5T2FZdnh1X1ZDRk5sRGtWQWp0TE9LaVR2QUNtRkg0bEdSUng0US1fS05EMHpHZmRoVmR4VV8xdmh6dUJsQk9CdGFFXzg3TnlB0gHYAUFVX3lxTE85aDhLX1F4d3VDUDVBZnZJM1VhekRXa0FLVDU2NWRjd0dJanpvVXpQTWZjcl9nUmJwd05RWUlYY1hodmpISXY3Z01EYzB1M1FSd0ZwY1hNenlEMDdjQWp4bzJqV2JVbjJ0Mld4Q1dFQTVrM05lMkkwb05BZTZZNmNuVGQtRk5EVEdUMHFSWVUtamdTb3cwSlRaaTFxOTUwOWFPeWgwMXZ5OXlxYl9hZzc2OHR1WnpwLVpNLThlLXlDY3BQOExEZmp2UEl1aVRvZ1JLOFhkNlJ2ZQ?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxsaWdhJTIwZGVmaW5lJTIwZmVjaGFzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjIxODY3NXww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 00:40:00 GMT"
-      },
-      {
-        "title": "La Liga MX definió los días y horarios para las Semifinales del Apertura 2026.\nComo se había especulado, los duelos se disputarán entre el miércoles 2 de diciembre y el domingo 6 de diciembre, tomando en cuenta la próxima participación de Toluca en la Copa Intercontinental.",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUl9NLWtxdlRaV2k5cURMbTNmVElBYWV4NENiNWcySHY5ODhCY0h4YVhfSFprTDVSZm9tNm9OU2pWZTVRSmlWM21waktzTGYwUDJqU0RRNVl0THVVOXZQLUNnUEliRDhYeURfVk9sSkdsMmd4SXVsRWtLaTdFZ01uMnVuaGdEZ0RMWkN2T2diQk1keDJZcmRsLWdhNEljRUlfVHRidTZYeC15MEtLQUFuQmdQSnp6TWFLSTBqVGoxVF9TRU5jYTJUSmtFVW9PZEFoYWF3Qzcwb2oydThBZGlYSU1TOVl1N3JZUUxoNGw4dGc?oc=5",
-        "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1762541024437-34409122c745?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxsaWdhJTIwZGVmaW5pJUMzJUIzJTIwZCVDMyVBRGFzJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjA3MjExMHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 20:30:19 GMT"
-      },
-      {
         "title": "Liga MX Apertura 2026: Cuándo es la Liguilla, equipos clasificados, eliminados y formato",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUkRLako4djdnQ1Qya2xPMmUyZUUwcWFBOXNMY1J6RHNnQ1hHdTI0M1dVMHFvM3JVbUlnRExQRTg5YVpYNU12dnlQeG5OUXVrQlNpZGdYcW1iZ0xBYmNQMVdLOEVKckVCcmVKYTFXdUllYWxoLUdFTk5ESzZSRERNNi1B?oc=5",
-        "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1542339754-fe63b8476ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxsaWdhJTIwYXBlcnR1cmElMjBjdSVDMyVBMW5kbyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYwNzIxMDl8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 17:22:00 GMT"
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1542339754-fe63b8476ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxsaWdhJTIwYXBlcnR1cmElMjBjdSVDMyVBMW5kbyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYzMjA1MTR8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 06:20:00 GMT"
       },
       {
-        "title": "Se definieron las semifinales de la Liga MX: cruces, horarios y cómo llegan los equipos",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkpCQ1pHYWdxSlp1VFhpUHlDQ2t3Wl9pdjRaem1rTXRUT0tiR0V4NkpVb1A0Zzc1eVBvVTIwTWFPQ1BsM0FMRkQtN04wT1ZCZTRLcVJVUVZ2LVlHLXRoM0lSVEw1X1d2TTlhS1dTc0xBVDJZbkV6ZHhrczY2S1YyNElCX3FnRlRaZllCcnRTUENMOEtEMUIxS2VKdlg?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxkZWZpbmllcm9uJTIwc2VtaWZpbmFsZXMlMjBsaWdhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjEzNjc3Nnww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 02:09:00 GMT"
+        "title": "EN VIVO AQUÍ: ¡Arranca el Toluca vs Cruz Azul! Semifinal de ida del Clausura 2026",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2kySjhGenJDeHBhRFFwU2NKN00xY3Qzb1lHTGl0TlpZV25kQXh6VTFKc3Zuc01jZzZ0NWZ2WFhBNkJzOFptYlVhTGc1aHh2MDFSRGFUc3lmemJqQzZ2dHhwMDY5SkJpdTM2ZW1kMC13MmJnTG1JOGpDTE56VC1nQ3d2dkhuNEFVTEVsSGh3MFpDNmpBSW5tMHlhZ2NWUWtLaXQ4eTBnM0hnQ2wycDNJNHBnaHQ5R3FwYVp4UQ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1698786039213-1d3aec21c6ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHx2aXZvJTIwYXF1JUMzJUFEJTIwYXJyYW5jYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYzMjA1MTV8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 02:03:00 GMT"
       },
       {
-        "title": "Lo que podría pasar con Israel Reyes y América si se confirma su dopaje",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUtRaGVtX3V1MTRmNmYyaDhfeW9UaDh4YTN2R2d6elEyN29Qcjk1U1FrdGlvYjN2Zkl3WC1vdm9GN2k3UGlqdFBKS3lHY0p5eDNJQmRpcGsyN0RMcFlJZk42M0FtZkVLNFNGdmlULUdsTi00V29yQ0g0ZnZuTTRqcVA2Mk91d0hBejVVQ3RGRkZMbmI0UkpjRVJSR29IUHBpTUhlRmtkTkNKWWFraUZHZGRHY3JyazhxdTRVTk52WQ?oc=5",
+        "title": "¿Listos? Liga MX anunció las fechas importantes del próximo Clausura 2027, con final incluida",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWo5a1VtWmNUWXV6NTFfSC0xX1lQR3hNM3lNMy14eXpFZ0lsUjg5RGxnTy1uZ0VkZVEyWWgzalN1MkNGelUxQ29hUTk2QVhHcmhDVmtBQ0NmZlpTa210UE9XeUtrMXljQkFSMFFmYmZvZy1HYktHOTY2bTJIV24xRDUwUEtjZGVZRmdTV3RfdkV0bmNSbE5OZTlhelBXTXBjMW40eDRLcUpFZi1HR3pmLU1seVpQNzVGdFZHSzg1bVVlZw?oc=5",
         "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1788534904703-140c037003f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwb2RyJUMzJUFEYSUyMHBhc2FyJTIwaXNyYWVsJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjIxODY3OHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 05:16:00 GMT"
+        "image": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?w=480&q=70",
+        "_pub_raw": "Wed, 02 Dec 2026 18:27:40 GMT"
+      },
+      {
+        "title": "Clausura 2027 de la Liga MX: fechas clave y cuándo empieza",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU1IV2h2N0pyQ1ZMTzBYNUV3Q2NIeTJVbzNiVnlyakNOeExCYWxUS0pBaXRYbXlseWZhTWFCMWpJaHNTQU9xVXhvdnNHeF8yVENPWXJkTjB2WnhkRS1sSXVzVWdKQ2VLUGRvZ1VtbmZ4YW5zUDF2QXo4NjR2SmpMNklmQVUtdUNSLVpfLWN0MlZQbG1Nb2xENkxNMzlQQkVEQmJnWU9Mam9EMi1GUEEwY9IBtgFBVV95cUxNeWJxQlY3MkRpM1hJRjJWaWU4QzdCX00yZk1LY1M2NzhPMkh3RThQeFRwSnVQSGpTNGNRSjdRcmZudzNTdjljeUxQTVMyUFlUOHBIUjNwaGtCczdBTFFmc2hpZkszMlcyeGFwNHNSRUZpZ1hESm5BTDBrQlpwYVlBZE05RjJQV1lwZWh3REtkamwxZU5va0Y2Q2FYVWpCRktJVUZKWlRLVGxISU1YMkZyeWRrRnNGUQ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxjbGF1c3VyYSUyMGxpZ2ElMjBmZWNoYXMlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MzIwNTE3fDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 00:27:56 GMT"
+      },
+      {
+        "title": "Cruz Azul vs Toluca en vivo: horario, alineaciones y dónde ver el partido de vuelta de las semifinales de la Liga MX 2026",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPY1FDYkw5NnB2ZHVGQ05iQ0hGQTM4aXJSc1NzQ2l6eXN0RTlob0RRdzREXzlVWGlTVmVoLUVkemFUWWJUWEtIMGpSM1FGZ2s5T3dQRXM5cFBRYllxdEVWb2lSallkeXlfeWdTWmpma2xlMUpFVDk2a1JMcksxOXZ1cjNMM2IyRVFKOGtMQWdYXy0zUzBJa0xtQmJXWHoyM0tkREp2QlFkeGxQRXE3SFlxeHlpQUlNUjFTR1hiVkhaZm5DX2J3aW0ya2l3SERpajlnWmVFZHFhandPZVZsdU9YcmJFXzdic2d4QWk0Ri1qcXQyUm1IeVE?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 14:27:46 GMT"
+      },
+      {
+        "title": "Toluca gana 2-1, manda 9 a Qatar y la Liga MX ya piensa mover la final por si llega",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzZzZWRGbHpIUGJ1UXZycUFsaWVFTzI2RlFMRGdPZ3VrV1VHUXJ2RjczOVdxa09tS2RDeTZmYUt5RVlXUTM4ZC1KV2tXSjQ0d3FiX0pHREZqM2dxRVJlaTY5WW9UWlg1b0hkLTFLYTBIRFl6cDNkcTRrSzhPa3Q2SUdlRHlTcTRVWDBqZGZ3UHhIM0tRRVFkODg0aERDQzFDSGRvWUtKcUNSUQ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 14:55:00 GMT"
+      },
+      {
+        "title": "Cruz Azul se quema en ‘el infierno’: Toluca gana la semifinal de ida del Apertura 2026 de Liga MX",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHYwcHlHaHJkV004LU0wYVVvdFpKSFVRSnB3RDgtd0p4Tkl0M2lYQ2o4a1RoODFNbFRTcnpLdlJBWjU5WFh3eUtINjhVSHBPVmIxa2taOTVlVVhDM0JtbVl6ZC1vOWd1NDJCVmNtMjFWaHNrOUNPOVhTZ3VEai1kdWcxNUFjSW1URnE3TThfTC1YSWN6U01GZk92TkxtZmpiNU1PV2dBNlItT2l4LXBhUEtWb25nMjFrUXIzVU5weFdxQVlQbTNJ?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 04:15:00 GMT"
+      },
+      {
+        "title": "Cómo quedó la semifinal entre Toluca y Cruz Azul del Apertura 2026 de la Liga Mx",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSE00ZVh0UF8xUi1TWjkxcnB2WkNNQmd2cTlOUzFvTzRBN0d5cHRVd3JTSkV5VVFrOWtELW1DR1JQYkEzeThudzRzejlhWUR4d1d0bGVPMzhQWmF4aS1EUkFqU19YQ3pBTEppQmdkYkNjV1RlS0dCdnlwdDVseDlWQzk3enc5WXdtVHVrd1ZiRFhKQ3FXMTFOa0FZdmo3TTQzSzNiZENJQUNBeTRKYWdteVZhaW5VclBmVzV1TdIB1wFBVV95cUxQSk5xbU9heUJMYXMxVTdFMXROQzJXcjlidGVuT0dlcWo5clQxNTV6cTM0ZFdXTDZLdENldE51VFdWQm5EQWtfOFprTndvZEFiZldyUkpKR19QVFFWRmxMM2FMZ3FUMW9ZMElJUEtUcEtDdjg0TzJ5UE5OdDczaGpyMldmbzd5WnJVdzlFNko4dWVCb0wwNGo2S1pMOC0wNENZUTVfYTYyVTR1cERmUmYtQnFmOEN5cU41MGZMMGRRR1ZmUHJkTklrY1dCTWpSeUdFREYwbnZRNA?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1781298672611-21b4b777c94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxjJUMzJUIzbW8lMjBxdWVkJUMzJUIzJTIwc2VtaWZpbmFsJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjMyMDUyMnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 04:00:00 GMT"
+      },
+      {
+        "title": "⚽🚨 Sigue en vivo el juego de Toluca vs. Cruz Azul 🚨 \nTodos los detalles del partido IDA de Semifinales Liga MX 2026 EN DIRECTO\nhttps://mile.io/3Y43s3a",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOblRiYm9vYmNIU3lfOVhBOGpzY1FBVzJ0ajliam16ZmQ4V1FaTk16REQwNVlLSjdMWDJZSWU0TkRacXZkY0lDZXBYTjF2YnV4c0VibGlDd1VPMU0wOXJOSnZwVVl6ZEFFQzlVckR2ZDdNbEpwZVVGcGJta1JpT1Q4dzdlVVhpSHhHM21sVmJxamg2d05STzU3UTlvNVh1b3FRbjZLRXhEVkRzUmZjWWpsXzJETVZVS2NLQlhGdXJrR2RFQ2hLNUVLc1dPT0taZGFrTXFocE5MdG90Snc?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw1fHxzaWd1ZSUyMHZpdm8lMjBqdWVnbyUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYzMjA1MjN8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 02:14:44 GMT"
       },
       {
         "title": "Cruz Azul, el equipo que domina las semifinales de Liga MX",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3NPQ2paNFBjdUpETEpWOU83eXZBVzI3OF8wdWkzcVYwZjdUTkNLU1Z4dXE1OENyZ25hZnlEdE1DOUVjUGVWc09RUENoLU9iaURseVVpVUpvLTZRYVl0ZzRVTFZkV213Wm9DM0g0bjlIeFlNRnNCckw4MFZ2NDFnNnduZzcxQXcyakZfQzA0d3E5ZFRHaGFiV2ZCTjBrQ25ycFE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHYwaUEzUVBSLWFPRzRGd3BhSGNYSTVJNENkN3c1aWhaVmxBeWdJay0xMm9CNHFkTWJkR213aThlWXVhSzlleWJNSmdoNDVqN1dnV0k0WGloZEhNdHdZRTNCcmNodUZ2TVJrWkVGLXJNdlVOb1k1MlBOMGZBLWpyOWZteHpUUTF3Vkx6Q2Qyemg1UzVOcjdQN29henRsVDVOMzczTHpXZmxydw?oc=5",
         "date": "2 dic 2026",
         "image": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=480&q=70",
         "_pub_raw": "Wed, 02 Dec 2026 03:30:00 GMT"
       },
       {
+        "title": "Chivas y Cruz Azul, favoritos del alcalde Giovani Gutiérrez para la final de la Liga MX",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFN2YTBSajVMcUZYN0FDbWd4aDc2ZkxrNlRnRk1GWXZrNnRDWFhpR1Zod2tpMkVDek5lMjVZNk82R3dDWGlxQTdVSkRmemkxZWQ0MHYxYWRlVEZYZ0ZMbmswc3lIMFFCd2oyaGtyVmE4cE9QREVZaXNseWJNT193endOSmt4SmZqekNvTlZLOG1JOGd4aFFMRGtZRFJBX3pxU2FuaHp1UlFmcU1ieWN6M2l0bWlkVVYyT1pDYTVyU21aWEZHTXoycmdEZWpEdw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 09:22:05 GMT"
+      },
+      {
+        "title": "Lo que podría pasar con Israel Reyes y América si se confirma su dopaje",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUtRaGVtX3V1MTRmNmYyaDhfeW9UaDh4YTN2R2d6elEyN29Qcjk1U1FrdGlvYjN2Zkl3WC1vdm9GN2k3UGlqdFBKS3lHY0p5eDNJQmRpcGsyN0RMcFlJZk42M0FtZkVLNFNGdmlULUdsTi00V29yQ0g0ZnZuTTRqcVA2Mk91d0hBejVVQ3RGRkZMbmI0UkpjRVJSR29IUHBpTUhlRmtkTkNKWWFraUZHZGRHY3JyazhxdTRVTk52WQ?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1788534904703-140c037003f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxwb2RyJUMzJUFEYSUyMHBhc2FyJTIwaXNyYWVsJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjMyMDUyN3ww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 05:16:00 GMT"
+      },
+      {
         "title": "Estos equipos de la Liga MX tomarán las decisiones del futbol mexicano; así quedaron conformados los comités",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXZhTDR3MmFfVWlFMENReWhTb0NDNWRXUHRtd3J1U2NqZXRsZGJyMGZCTTl3Mk5aSWVMZXoyWFZsanMyOEotbVNsRElmLUNSZ19IVUt5VS1uQUhBNi1hRmNxMGtEM21uRlhsU05aTS10X1BMdFVhcXFHT1V1UFZ2YTBIZ1R5bTJYMHpiTVhaV3ZoYV8yTlQ3MDgxa0dCSDFFTlp3N0RDME9kZk50VU84U25DNW9aU1VQLTJtMUMzdHFCdlhQTzRidmQtX0l3N3F6aWlEWGxKQkY2N2J2MXBFTkpn0gH2AUFVX3lxTE1WVDgxWHZQYWdHNWpSY2gyZ0VTV0hoc1hyX0l2a1JHMTEyR2UtalhqVHNoQ05HbEkxOFRlOEZiQjRFeFdUVndfZnhfRUJMUzdrODRUVjYzYkRVREdDZmJmU3E4TXBwS0tONE83TlhiTUJfcmVfY0Z4V3ZkSXJfSTdWSk0yb2l2Y0lRcFN1X3dEWXNIbzdCeUJjNG8yNWJsOHdzdU9aRksxaUNyZG5fbktteVRCX2NHU3RQUkNySGF4T1NRTnV0UU9UcTVxSld5UFAyRkc5cTA4MEFjcXFVQUl5X0NVbVdvX2wySXVQcjIzcDgzQkU3QQ?oc=5",
         "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1732037618180-b858701bc106?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxlc3RvcyUyMGVxdWlwb3MlMjBsaWdhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjIxODY4MHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 00:11:31 GMT"
+        "image": "https://images.unsplash.com/photo-1520621547148-caeb79466a2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxlc3RvcyUyMGVxdWlwb3MlMjBsaWdhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjMyMDUyOHww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 17:57:00 GMT"
       },
       {
-        "title": "¿Le conviene a Toluca jugar la Final de Liga MX en fechas navideñas? Así le fue a América y Monterrey",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVHh4ODhwUzdzdHVpVkdCVGpLWXRRLVpsUUJXSDVBTTlYTVpZMmpDNFQwWW9SMzZFYXBscVdybVdBNzNpdktla1BpTlJjWHFTY25tUWYzeVJNSnVBV0ZPanVRSVVoeWQ0TnBMUWluNi1FTTBsb2lvQnpsZFh5M2VCM3FkYmlBX09IWUZybjU5R3VkNlI0LWFiMEtoMFpPY2hzdDNPRDZwcVdJWTY3RW1mc1d2NlhEcm96YjZtZ2huMmNhaFR1NnZEN19fZDNaZjBOWnfSAdIBQVVfeXFMUHcxZlFzNGJ0eTJUcTVHYXk3cDctMi1BNTgxcVBjdUZuemJwSDBoS1NDZ2pyQzZndGJKaURJclBpNHhrWHprb3hHUzI1cHlROS1oSklhX2pPZzlEaWVJejlzS2Y4ZXZmaWJXR1ZnRkdfLXVsWVFQNVNlSTNqbnlrdjFNYWt4RHptUjVnczZlaHhYY3B5eUlXY0xLbXJpNXdJbUdEdlBCem1NaW9IRjM4UWhXdlR2dlF4RmhxcGJxb0Y3bWdLVl9vU2NYMXR5QjdvNU9R?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?w=480&q=70",
-        "_pub_raw": "Tue, 01 Dec 2026 18:24:00 GMT"
+        "title": "Sobre las Chivas: Con Toluca dividido, Cruz Azul es el favorito en la Liga MX",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcEVfeTdPTVRtNGk0Y1YtdERNNHMwdUFUeXZJNm82ekdfc2RyTVNGVko2UWZSQ2wzMWRSOFhUQ0hQc0M3TEFkUDFLODdxTVZ0SGEzY1RnVHVmVGhFTjNqSnp0TzRCeXhDVFpIalpzZkNrd3RoUUxMOUFVRmsySkVYRkxwUWdaYUg3REF5Y2d6MkxhbENINm1HQm9iY3JfT2l5X2xnbWhFOGbSAagBQVVfeXFMT2dTWk4za1FPeFhwS1RTNUI5RzFYeHVwYVlTNkRnVDljeTJLMGpXeFRSbFJuRXcxYmJPRzdyMkUwcm42QkdHeGw0REd1Q1FraVFPT3pXSFFOZnBSd2ZVNTN3R2NfUUZhNE04SFBBQnJ5dFBjZ1hRLTI2Q0ZnV090ZTVrYzBSbVpDUFJFWFlaaE5nUFl0REpSN0ZEMllTUEtjYVFNYkViZ2h4?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=480&q=70",
+        "_pub_raw": "Wed, 02 Dec 2026 18:43:38 GMT"
       },
       {
-        "title": "Ya hay árbitros para el Toluca vs Cruz Azul y Monterrey vs Chivas; César Ramos entra a escena",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlAyQ1BJenJsTkVJeWl0bnR4WVlBcDNVSjE1ek1yam5vR2FxOVVRb0xsei1kUmwwN2NoNkkxTWljOXJrTEZYNHFTZTZLSnFRNE1CdDU3UVBJazFITnNEM2E5NVJKdWRsY19od3VLQ3V0bnJEQ2N3Mm15NGZzelYwMVhlUzNvVWFuUWNGX08za1JueU02TGJyMG8xNW9IUHhTOGVWSlN4Sy1XQmdHbDFRUGZiOGNhSWhhYUYtdHJ3bnNYQUpObXdFUWo0MXpiOWvSAeMBQVVfeXFMTk5tWWl0SVc1bkdobkhVQ0dXTjRyT0RiQVhBdEt3WHA3Q1hVanVJNWk1U2cxVldBMUdkYVFDZlVnLUM2T3NKLVc5WlZ4NjB5azlKa1ZNTVRfOThMQ21YVVE4YXY4ZTBLZFJfWGRRNm94QnFoQlZzWFlMVzR3Uzg0QVUwMFhSeUkwMGtOQlBYWUo2WlF1aFpaa2luU2kyM2xkei1zZ1RWdU9HSXhEZndYS2lyelFEYzIyMUtpalNCWGJYVUdzQnJnOEJIaS1WcFVYZmpzSlZVNzlJLThSSUpfYWt2elE?oc=5",
-        "date": "1 dic 2026",
+        "title": "México vs Guatemala: Fecha y sede confirmada para el amistoso Rafael Márquez vs Luis Fernando Tena",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUW41eThiRENJekNKOC0yZDZpSW1jUmZvZFllbDNpUmt4ZTFpckIyN3liUk1TZjVSNDNmWXRvTXZRWV9ZSTQ2UVFnTmdxcGFOUFl4WFB3OGlyMFpVNFlsZC1adTI0ZmE2U3VEMjVHbDNRaW9XUU4yMld5aTJVUE1DdTd0S0lIMHpucld4eWRRWVU3UzBKRHZWc2VTMk9zcTEwTVctS0RTRE0waUlMVlE3RC1PUXlyMUNjOTNkUVN5dkU1VUc2WU9BVmxXMWozWVF3V3VVMElQTjEtY091M1NzaHlB0gHiAUFVX3lxTE1OdmFQd1Q1cTFUaW1vZ3N0MTVwRVB5cjVCTFFfN0lpUW1jWGNkZUFWTndObWZUTkw3cnNMS3lFMnpZSEJ2amdYSmdiT1Vhakd3OGdBOXE5N2dRX0N1WHg4cEx1Z0l5OUZhQXFqLXRiTzJESk5XUkozMllNOUhmQlhnd1VXNmpIUWZnLW9UUk5nZ1ZWNUk3MkZHQ1JuOURnaGNGMy1qQURaSHdUUVhxNWFPTFZjblVVeWhqNVVNeThwS0kzTjBJaG5kRzl1VEdDek0wbnZ1TFJEQnpWdWZGM012Mmc?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?w=480&q=70",
+        "_pub_raw": "Thu, 03 Dec 2026 15:43:21 GMT"
+      },
+      {
+        "title": "Memo Ochoa recibe el Premio Nacional del Deporte por su trayectoria con la Selección Mexicana",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVZ4RGpqYmpPb1ZIVTJiYTluTWZYUWZjVFhMc21saWJoUW9tWUdxcGgyd0M1Z1lsLWJfZC1QNFRrRkdtaWY4N0RqVy03MFJPaFAwR0l3Q2hHVGc2Nk90N2Y0Q2p5cUFKbU1za3RSS01VVkdhV3RvY0FseVlJTllZQzVhQXNOTmlrRVd1TmM5OTh1ODJrck43VS1CSnNKTldTN2lxQmIyNGtLNzZKNlQ3RmFtRzJhUkhvYkprTG9vZk5sSTRQQkIzS1F0TjlWU0V0VjNMeUR6WU5Dc2hWclHSAfgBQVVfeXFMUFljaDhBY01fMEw0RzlLU1c2alllekRlYzVzTXZqNWlqQ1o0UFFESm4xYmJoMjBjaGk4Z1ZUV0s2bFhNUkpxczQwS1BwVkxzSU55R0J1MXVKNGlmdjQtei0wMGxSNzhFWXBzckJfV0xqQkd2ZU12LWVQeFM4eTBaT0JEaGNkdEREQTZWUUJ6MVlySmstcEM4c19xRHJaOTBySDFmZWhXbE1CZ2o2b2JKSmFhM19feTFTYko4RXJlQjVOWkZFZWNqc3R0R0E3TklkdGRVcEViV0dpU0F0VUpaQlA2ejhzRF9lNU8xNXhMbnlQeXEwSFJUaGo?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1560825231-0251b61c8de7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxtZW1vJTIwb2Nob2ElMjByZWNpYmUlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MzIwNTMxfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 08:06:59 GMT"
+      },
+      {
+        "title": "Federación Mexicana de Futbol destaca resultados de las selecciones nacionales en 2026",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDAtWHJpcFN5VjE0YlFmMWxGM2lJZ1NSckk5VHhpYldYX2JobzM1ZWpialdiVkVyQXFjeHhSeENEZ1JsYVpOQS1sUXkyOGtCckZBWDU1bEx0V1d6M1ZLY0JLZjZnVVRuYXRVclZrTjUxZzdTd29JTXdIWTlzTUQyMXFTcWV1MUNLZXNJeUdGVU5YSTNpbFNXalN4SEtjaWpnQmhSNENxVk1sR0FzWkE?oc=5",
+        "date": "2 dic 2026",
+        "image": "https://images.unsplash.com/photo-1732037618180-b858701bc106?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxmZWRlcmFjaSVDMyVCM24lMjBtZXhpY2FuYSUyMGZ1dGJvbCUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYzMjA1MzJ8MA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Wed, 02 Dec 2026 16:50:00 GMT"
+      },
+      {
+        "title": "México vs Estados Unidos femenil: cuándo y dónde ver el partido por el tercer lugar de Concacaf W 2026 - esto",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQzRZeG5RbnNQeU9wU2NvbDBtcXRVNENfRDlWdmYwNVR0Sm1TRjNiUU1rSGRwM0hkWFlVYUNzeXJNX1pQVGVQY0NPVmZOWFlxXzQ1ckpKdEt2MU5DNFFvcXBfMUg0NmVjTHV1dk1qUnpxT0xKQnNZZUpIckk5dDRMcEhUYWM5ckRmUlY4ZktkNDZOTzlxNUlfSzRkYmI5alJKc3VMdEVkT003TjBnakZ4V2FMRlZ0YzJQUklSS2h3SDNOWFNQLW5aTFpPWjZhYTdpMmN6R3ZudkhRQmJmaG5QTVJtTEt4TFND?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1609779858641-af32f73effa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxtJUMzJUE5eGljbyUyMGVzdGFkb3MlMjB1bmlkb3MlMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MzIwNTMzfDA&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 02:35:50 GMT"
+      },
+      {
+        "title": "SK Slovan Bratislava vs Shakhtar – Pronóstico, Marcador Exacto y Apuestas | Champions League",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qUFd6WjNqNnJJV3ZPaVcwQzAxSzNzalFGTjFzZFh0S093QkdRdVp2SEVSN2o3Qk5BWTR6OThqQkZuNzUwSVFLRDZCTW1JeFRfaXF0WWIxVXhHZw?oc=5",
+        "date": "3 dic 2026",
         "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=480&q=70",
-        "_pub_raw": "Tue, 01 Dec 2026 18:01:53 GMT"
+        "_pub_raw": "Thu, 03 Dec 2026 10:30:37 GMT"
       },
       {
-        "title": "Posible dopaje en Selección Mexicana, previo a la Copa del Mundo 2026",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYThnR05KTmNMUFJPNE43TWJGNWZGamY1MTBjZ3NQUkUxVHhkRUlaNU91Ulc5VEZoSVNWUW1ubG9xZmpoUHRlbjdLcU9KaDBuSzA3cDZ3S0x0dGVYc25JMWY1ZFRHbXpMWVI2NV81LXZOdV9uZ0FPaXRnU1MtOE9WVkc5YVFuenB2dzFSMmlMay1SbkxxUjc4VHBVdzVIWnlWVEZKLWs0S0dMTHJM0gGsAUFVX3lxTE9MbUxRaXY4R0JSSGlzUjhlRktCTHM3V3VPUGl1dklfY3dZM1IxUUNrajhWcmNlNkVVUGtpem5wb3Naa3p6by1VRmFrUmVUdFZoNEZNSDlHSlV2YkJTejZHNElZNFdHRDhyZUl6Y2FkeUVRdTlMM1FJVkFrUFBjMW51Vm13RlEwbFR4bWJzanFkT3R6SWJWOTdtWjhNaWY4TVBJdkhIYmtFcEthUm4?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwyfHxwb3NpYmxlJTIwZG9wYWplJTIwc2VsZWNjaSVDMyVCM24lMjBzb2NjZXIlMjBmb290YmFsbCUyME1leGljb3xlbnwxfDB8fHwxNzk2MTM2NzgyfDA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 02:48:00 GMT"
-      },
-      {
-        "title": "Futbolista de la Selección Mexicana habría dado positivo a doping previo al Mundial 2026: Israel Reyes sería investigado",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZGZqWkZjTWx1ZndNNk9rblZuZkhyM3dXSm5XYXppLUl4S3FuVldySlVKaHNpUjFWSGlHVDhDSHhLaVE5bGV4VHo1YWtFUDg5LXF1WEhtT3hNQ3o1TmJvYWhZRHNmb0VLb09fbEgtM2tISzJXRFVibW1DLXlpSUhaM1dDWFI2VzMyUm41emtFOEYwZVdNdjVwU1R0MkYwblFTWDZRT1V1bklVcVdkOHIzeWt3dzNzUDdmbXJjaEx2QzMtVHJIazMtV1pwTVk1azNCc05xa3Z6YnpoZkZqcV9DaERlVDZzLUhaR2VES1gwSTJ6U0VTOGZEVUxpRURfUdIBmAJBVV95cUxOcTZEMkluLTZ2UDh2OEIyM3J4SXJmbFhvMWhSdW50UXU4N3ZHZkptNldmcC1uTWZQTjRHSGRHS0ZMWEYxTjlVSzJQTVFQdUhtQ1lWSXhVSXV1M3l5RE12T2pmcDZXejV0a0dLWlVpVXRRV1o5eVlHYWQ1OUFUdDduNDkxVkcxZVFKaEIwcHUxdW1XcTI5bl9vRXlBZTBlZFdpZWEtR1l0bWp0TVNScGNqYUYtU29IY3ZObHFJQk0teWE2RFVjdHFabUpqbndYUVVRMUl6SXozS3dxbDZGRDRUeHpKbzBMTmhSVnoydjRTektfT2s3ai1kejVoempKeEZsZzNZLUV4aVdfRTNKUktqa1dyeWc4Zkdz?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1695076994814-98d9598c8d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxmdXRib2xpc3RhJTIwc2VsZWNjaSVDMyVCM24lMjBtZXhpY2FuYSUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYxMzY3ODN8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 04:10:00 GMT"
-      },
-      {
-        "title": "Estos son los partidos de Israel Reyes entre América y Selección Mexicana tras prueba antidopaje adversa",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDdYZkc1NzJoZ3NKNUFXQy05eUlpNlhXMExoMllEOGtrZ3BYS0d4YXdoaXFNVkdKMEVMZ0VrLXl3QS1OV0U0NDlIQmdlemhuMUZ3U0pYS294SkJULThQcWNkdVNDWVpnc0QtT3JreTdPUmZFXzdoTEFfS1hTb00yWXdoUVcwWGpqYXRjQ2JzeVZ6Um8tNTE2d19sYW9IbUZvT0ZUMEhxajg3NlJDRkxjWktrRzlnNF80bEZpVGEwSHBLbzRVejlIMmdtX1g?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=480&q=70",
-        "_pub_raw": "Tue, 01 Dec 2026 16:46:00 GMT"
-      },
-      {
-        "title": "Canadá impide final de Concacaf para Selección Mexicana Femenil",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakxxcWdRMC01eGxhNm41MFJJeVY2TkRSc1dJQ281ZDFubnVBejJiZnMtcGQ0UWdSdlY2d0ZSNXZoVkNuaHdfcUFmOVMySllPMEZNYTVmdXE4VHdSOTFTaEtndW00RG96bWVsaUM3Q0FrM1UxWkNLVWVYeVBURFNjb0x4WFdLY2xYUTdKTlltNG9BMFBuS2Y2emJNR2tpbDFfS09GY2FicVJTaXh4end0blI5TzFhYnJm0gG-AUFVX3lxTE5fcGNFRHFBbVY1ZmlGN3dKNmloVWJUMnJydE5RalJoUnh6RFlSNHM4RXNXcVlSQ3FNRHpBOUtqa3BiZzBQT1dmeHB1bFZWQXJNM1F0dnd3MEhvSnNkMTh6ZWV0anBXUFkwZ3M4X1F4YWI1UU9sY1E3bUJnWV8tbE9vTUFHRGlpdE1xS1ZLZjg2enoxay1XemUwRE1wTHJCR3ZUT1dhMm1iT215Y2VXRzB4RmJ4UmxnaU11WmtEMEE?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=480&q=70",
-        "_pub_raw": "Wed, 02 Dec 2026 01:50:26 GMT"
-      },
-      {
-        "title": "Selección Mexicana Femenil pierde ante Canadá en las semifinales de la W CONCACAF 2026 - esto",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSmFUTUVEUW1KZlV0NXZNZjgyYktnTlpyelhtRjAtbjFESjFFUmJSQW12c2FvSF9ya0VCWmlQODhKaHBabm9melZHZXBWaEJoc3RuYWV0YUE2YjBjZWtXNWlrZ1hWMXY3UGlBTFNCN0FnenJyWG5FUlZBamFjSko0T1N0NWc4aXB2UVc0SUVfNGhDLWF0Tmdscm11eUx1TWIwendhTDVlZWZzZTBmX0wzTVlTWW5kajRBaHdTT3B5RmtieW1ubU9hOS1laUx1X3JmRkV2Rg?oc=5",
-        "date": "2 dic 2026",
-        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxzZWxlY2NpJUMzJUIzbiUyMG1leGljYW5hJTIwZmVtZW5pbCUyMHNvY2NlciUyMGZvb3RiYWxsJTIwTWV4aWNvfGVufDF8MHx8fDE3OTYyMTg2ODd8MA&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Wed, 02 Dec 2026 01:57:59 GMT"
-      },
-      {
-        "title": "Gilberto Mora, la joya de la Selección Mexicana, disfruta de Los Cabos",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVRocEJGUGVhNG9EeTdCQVhRSjVQVHN4TzVQUV9hR2haWm1qdDlHVFB5bncyT2lPZEYzdVJZTTMtYS1oeTgxbWJFNDhVdVM0aTVJc1ExQ1g2X29YTWRYVFhVTk9YVl9XTFV1SU1DMGx1XzFUb0JJZ3Boc2xkQWtfZmt6cHFMOGU3eEtmLUpmWjBNcTlMcTR0eDZ1WVFNZ1NQeXU1aW1IM0dZR1VoU0pZ?oc=5",
-        "date": "30 nov 2026",
-        "image": "https://images.unsplash.com/photo-1617337331555-d5ce4bdf39dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHw0fHxnaWxiZXJ0byUyMG1vcmElMjBqb3lhJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjEzNjc4NHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Mon, 30 Nov 2026 19:02:06 GMT"
-      },
-      {
-        "title": "Barcelona - Man City 1-0",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVTg3QlVIcmJQT2xTVlFmMHdWb1l5aTRZcXg3SU00UnhhalR0dFVjOXdMb1puVVJScDFwdmFHaWNuaXBYN0RXa2FMSGxUTkhaSHVaSVh2aS1GWGdWODJ5Yjk2VlpmSjR4WW9lbldjRDNXaENGdXFscm1qNnJwdjJJb3ZzVWF4TGR6TzJKYjVGb2p2NlVHSXRRaG14bXVBVFZVUzFSSVJUT1MtUQ?oc=5",
-        "date": "1 dic 2026",
-        "image": "https://images.unsplash.com/photo-1617337331555-d5ce4bdf39dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwxfHxiYXJjZWxvbmElMjBjaXR5JTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjIxODY4OHww&ixlib=rb-4.1.0&q=80&w=600",
-        "_pub_raw": "Tue, 01 Dec 2026 11:01:09 GMT"
+        "title": "LASK Linz vs Fenerbahçe – Pronóstico, Marcador Exacto y Apuestas | Champions League",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbUR5dDZLV1RfdV9UU2o5OU5qMnRuUUp0QWUzTlBHQUJUSlFoUW1Sa1VYX1JLdEN0d2F6WVVPUjJjcHpVVk4wOXl1OEltbFA1eXhValRLU3Zndw?oc=5",
+        "date": "3 dic 2026",
+        "image": "https://images.unsplash.com/photo-1784522415673-e03114ad1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTA5Mjl8MHwxfHNlYXJjaHwzfHxsYXNrJTIwbGlueiUyMGZlbmVyYmFoJTIwc29jY2VyJTIwZm9vdGJhbGwlMjBNZXhpY298ZW58MXwwfHx8MTc5NjMyMDUzNnww&ixlib=rb-4.1.0&q=80&w=600",
+        "_pub_raw": "Thu, 03 Dec 2026 10:37:51 GMT"
       }
     ]
   }
