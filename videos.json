@@ -1,20 +1,27 @@
 {
-  "updated": "01/01/2027 05:47 UTC",
+  "updated": "01/01/2027 16:26 UTC",
   "sports": {
     "bk": [
+      {
+        "vid": "tVmwC-ORBSs",
+        "title": "NBA&#39;s Nightly Recap | December 31, 2026",
+        "thumb": "https://i.ytimg.com/vi/tVmwC-ORBSs/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=tVmwC-ORBSs"
+      },
+      {
+        "vid": "3_8G9h-OK5A",
+        "title": "NBA&#39;s Top 10 Plays of the Night | December 31, 2026",
+        "thumb": "https://i.ytimg.com/vi/3_8G9h-OK5A/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=3_8G9h-OK5A"
+      },
       {
         "vid": "joiWPxmtlSw",
         "title": "Devin Booker DOMINATED with 37 PTS, 6 REB &amp; 9 AST | December 31, 2026",
         "thumb": "https://i.ytimg.com/vi/joiWPxmtlSw/mqdefault.jpg",
         "date": "2027-01-01",
         "url": "https://www.youtube.com/watch?v=joiWPxmtlSw"
-      },
-      {
-        "vid": "418jPa-v7Cg",
-        "title": "EXTENDED: HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
-        "thumb": "https://i.ytimg.com/vi/418jPa-v7Cg/mqdefault.jpg",
-        "date": "2027-01-01",
-        "url": "https://www.youtube.com/watch?v=418jPa-v7Cg"
       },
       {
         "vid": "qIK1OXaz9Kw",
@@ -29,13 +36,6 @@
         "thumb": "https://i.ytimg.com/vi/0y8dhmpFqX0/mqdefault.jpg",
         "date": "2027-01-01",
         "url": "https://www.youtube.com/watch?v=0y8dhmpFqX0"
-      },
-      {
-        "vid": "qj5H4hV6zJc",
-        "title": "Luka Dončić (36 PTS) &amp; Austin Reaves (33 PTS) LIGHT UP THE SCOREBOARD | December 31, 2026",
-        "thumb": "https://i.ytimg.com/vi/qj5H4hV6zJc/mqdefault.jpg",
-        "date": "2027-01-01",
-        "url": "https://www.youtube.com/watch?v=qj5H4hV6zJc"
       },
       {
         "vid": "7OJEhMZAS9A",
@@ -98,6 +98,34 @@
     ],
     "fx": [
       {
+        "vid": "exb719dbaww",
+        "title": "Hasta 4 jugadores del BETIS montaron el contragolpe en el gol de DEOSSA",
+        "thumb": "https://i.ytimg.com/vi/exb719dbaww/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=exb719dbaww"
+      },
+      {
+        "vid": "fC0QxNXc05s",
+        "title": "CELTA 4-1 RC DEPORTIVO 2016/17 | Resumen ampliado",
+        "thumb": "https://i.ytimg.com/vi/fC0QxNXc05s/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=fC0QxNXc05s"
+      },
+      {
+        "vid": "mMafIoA2-tQ",
+        "title": "HUGO GALDEANO, la NUEVA PROMESA del BARÇA que deslumbra con 12 AÑOS",
+        "thumb": "https://i.ytimg.com/vi/mMafIoA2-tQ/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=mMafIoA2-tQ"
+      },
+      {
+        "vid": "H-2iNKv5K0c",
+        "title": "La jugada del Sevilla FC en el gol de FOFANA es una maravilla",
+        "thumb": "https://i.ytimg.com/vi/H-2iNKv5K0c/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=H-2iNKv5K0c"
+      },
+      {
         "vid": "nufQs49GuPg",
         "title": "¿Quién es el NÚMERO 1 de 2026?",
         "thumb": "https://i.ytimg.com/vi/nufQs49GuPg/mqdefault.jpg",
@@ -105,32 +133,18 @@
         "url": "https://www.youtube.com/watch?v=nufQs49GuPg"
       },
       {
-        "vid": "gsrfQIPQC5U",
-        "title": "Parece que no hay una cantidad suficiente 😭🍇 #LALIGAAmerica",
-        "thumb": "https://i.ytimg.com/vi/gsrfQIPQC5U/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=gsrfQIPQC5U"
+        "vid": "Y57jWk3WLTA",
+        "title": "BEST Champions League Goals From 2026",
+        "thumb": "https://i.ytimg.com/vi/Y57jWk3WLTA/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=Y57jWk3WLTA"
       },
       {
-        "vid": "NQmEnFdcyeI",
-        "title": "Un día con un FUTBOLISTA PROFESIONAL: EMIL AUDERO",
-        "thumb": "https://i.ytimg.com/vi/NQmEnFdcyeI/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=NQmEnFdcyeI"
-      },
-      {
-        "vid": "3YYXAApX45k",
-        "title": "Carlos Espí y los minutos finales",
-        "thumb": "https://i.ytimg.com/vi/3YYXAApX45k/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=3YYXAApX45k"
-      },
-      {
-        "vid": "LnX610Q_bqs",
-        "title": "Los 100 MEJORES GOLES en 2026 en LALIGA",
-        "thumb": "https://i.ytimg.com/vi/LnX610Q_bqs/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=LnX610Q_bqs"
+        "vid": "91NYTDKQymM",
+        "title": "Rashford’s assist 😍",
+        "thumb": "https://i.ytimg.com/vi/91NYTDKQymM/mqdefault.jpg",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=91NYTDKQymM"
       },
       {
         "vid": "m_VCieFEDwQ",
@@ -138,20 +152,6 @@
         "thumb": "https://i.ytimg.com/vi/m_VCieFEDwQ/mqdefault.jpg",
         "date": "2026-12-31",
         "url": "https://www.youtube.com/watch?v=m_VCieFEDwQ"
-      },
-      {
-        "vid": "iND8cbxTOKI",
-        "title": "EVERY UEFA Trophy Winning Team 2026",
-        "thumb": "https://i.ytimg.com/vi/iND8cbxTOKI/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=iND8cbxTOKI"
-      },
-      {
-        "vid": "pj_1bZzgP7o",
-        "title": "Maguire to the rescue! 😮‍💨",
-        "thumb": "https://i.ytimg.com/vi/pj_1bZzgP7o/mqdefault.jpg",
-        "date": "2026-12-31",
-        "url": "https://www.youtube.com/watch?v=pj_1bZzgP7o"
       }
     ]
   }
